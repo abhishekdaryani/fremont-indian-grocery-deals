@@ -3,6 +3,7 @@ import { ShoppingCart, Search, Tag } from 'lucide-react';
 import { CartState, CartItem, DealItem, WeekData } from './types';
 import CategoryTabs from './components/CategoryTabs';
 import ItemCard from './components/ItemCard';
+import StoreDealRow from './components/StoreDealRow';
 import ReviewModal from './components/ReviewModal';
 
 const STORAGE_KEY_CART = 'figd_cart_v1';
@@ -92,6 +93,24 @@ const App: React.FC = () => {
   }, [catalog, saleOnly, selectedCategory, selectedStore, searchQuery, stores]);
 
   const onSaleCount = useMemo(() => catalog.filter(isOnSale).length, [catalog, stores]);
+
+  const isStoreView = selectedStore !== ALL_STORES;
+
+  // Single-store view: active deals grouped by category (catalog order),
+  // items sorted by name within each group. The category filter and search
+  // already narrow activeItems, so a selected category yields one group.
+  const groupedStoreItems = useMemo(() => {
+    if (!isStoreView) return [];
+    const groups: { category: string; items: DealItem[] }[] = [];
+    for (const cat of categories) {
+      if (cat === 'All') continue;
+      const items = activeItems
+        .filter(i => i.category === cat)
+        .sort((a, b) => a.name.localeCompare(b.name));
+      if (items.length > 0) groups.push({ category: cat, items });
+    }
+    return groups;
+  }, [isStoreView, categories, activeItems]);
 
   const updateCart = (id: string, updates: Partial<CartItem> & { item: DealItem }) => {
     setCart(prev => {
@@ -185,39 +204,71 @@ const App: React.FC = () => {
         onSelectCategory={setSelectedCategory}
       />
 
-      {/* Sale-only toggle */}
+      {/* Sale-only toggle — comparison view only. In a store view every
+          listed item is on sale at that store by definition, so the
+          toggle would be a no-op there. */}
       <div className="px-4 pt-3 flex items-center justify-between">
         <p className="text-sm text-gray-500">
           {activeItems.length} item{activeItems.length !== 1 ? 's' : ''}
         </p>
-        <label className="flex items-center gap-2 text-sm font-medium text-gray-600 cursor-pointer select-none">
-          <span>On sale only</span>
-          <button
-            role="switch"
-            aria-checked={saleOnly}
-            onClick={() => setSaleOnly(v => !v)}
-            className={`w-11 h-6 rounded-full p-1 transition-colors ${saleOnly ? 'bg-emerald-600' : 'bg-gray-300'}`}
-          >
-            <span
-              className={`block w-4 h-4 bg-white rounded-full shadow transition-transform ${saleOnly ? 'translate-x-5' : 'translate-x-0'}`}
-            />
-          </button>
-        </label>
+        {!isStoreView && (
+          <label className="flex items-center gap-2 text-sm font-medium text-gray-600 cursor-pointer select-none">
+            <span>On sale only</span>
+            <button
+              role="switch"
+              aria-checked={saleOnly}
+              onClick={() => setSaleOnly(v => !v)}
+              className={`w-11 h-6 rounded-full p-1 transition-colors ${saleOnly ? 'bg-emerald-600' : 'bg-gray-300'}`}
+            >
+              <span
+                className={`block w-4 h-4 bg-white rounded-full shadow transition-transform ${saleOnly ? 'translate-x-5' : 'translate-x-0'}`}
+              />
+            </button>
+          </label>
+        )}
       </div>
 
-      {/* Grid */}
-      <div className="px-4 pt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto">
-        {activeItems.map(item => (
-          <ItemCard
-            key={item.id}
-            item={item}
-            stores={stores}
-            store={selectedStore === ALL_STORES ? undefined : selectedStore}
-            cartItem={cart[item.id]}
-            onUpdate={updateCart}
-          />
-        ))}
-      </div>
+      {/* Grid: compact category-grouped rows in a store view,
+          comparison cards in the All stores view */}
+      {isStoreView ? (
+        <div className="px-4 pt-3 max-w-5xl mx-auto space-y-5">
+          {groupedStoreItems.map(group => (
+            <section key={group.category}>
+              <h2 className="flex items-baseline gap-2 px-1 pb-1.5 text-sm font-bold text-gray-700">
+                {group.category}
+                <span className="text-xs font-medium text-gray-400">
+                  {group.items.length} deal{group.items.length !== 1 ? 's' : ''}
+                </span>
+              </h2>
+              <div className="bg-white rounded-xl border border-gray-200 overflow-hidden divide-y divide-gray-100">
+                {group.items.map(item => (
+                  <StoreDealRow
+                    key={item.id}
+                    item={item}
+                    store={selectedStore}
+                    stores={stores}
+                    cartItem={cart[item.id]}
+                    onUpdate={updateCart}
+                  />
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      ) : (
+        <div className="px-4 pt-3 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 max-w-5xl mx-auto">
+          {activeItems.map(item => (
+            <ItemCard
+              key={item.id}
+              item={item}
+              stores={stores}
+              store={selectedStore === ALL_STORES ? undefined : selectedStore}
+              cartItem={cart[item.id]}
+              onUpdate={updateCart}
+            />
+          ))}
+        </div>
+      )}
 
       {activeItems.length === 0 && (
         <div className="text-center py-16 text-gray-400 px-6">
