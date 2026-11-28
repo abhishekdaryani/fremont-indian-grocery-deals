@@ -1,0 +1,2102 @@
+[
+ {
+  "name": "BANANA",
+  "price": 0.69,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "MEXICAN PAPAYA",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "PINEAPPLE",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "COCONUT WITH STRAW",
+  "price": 2.29,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "YELLOW ONION",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "BOK CHOY",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "WHITE ONION",
+  "price": 0.69,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "INDIAN EGGPLANT",
+  "price": 0.69,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "DONGUA",
+  "price": 0.69,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "GREEN CABBAGE",
+  "price": 0.79,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "YELLOW KADU",
+  "price": 0.79,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "BROCCOLI",
+  "price": 0.89,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "CAULIFLOWER",
+  "price": 0.89,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "CILANTRO",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": "2 for $0.99",
+  "category": "Produce"
+ },
+ {
+  "name": "GINGER",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "DAIKON WITH LEAF",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "RAM TORI",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "TINDA",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "FIELD CUCUMBER",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "GREEN ONION",
+  "price": 1.19,
+  "unit": "ea",
+  "deal": "2 for $1.19",
+  "category": "Produce"
+ },
+ {
+  "name": "GREEN ZUCCHINI",
+  "price": 1.19,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "INDIAN CARROT",
+  "price": 1.29,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "OPO LONG",
+  "price": 1.29,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "POTATO 5 LB BAG",
+  "price": 1.49,
+  "unit": "5 lb bag",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "ROASTED PEANUTS",
+  "price": 1.79,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "POTATO 10 LB BAG",
+  "price": 2.29,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "WALNUTS",
+  "price": 2.49,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "RED ONION 25 LB BAG",
+  "price": 14.99,
+  "unit": "25 lb bag",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "FRESH ROTI PACKS",
+  "price": 5.99,
+  "unit": "10 pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "WAGH BAKRI PREMIUM TEA",
+  "price": 7.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TATA GOLD TEA",
+  "price": 7.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BROOKE BOND RED LABEL 900G",
+  "price": 7.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BROOKE BOND RED LABEL 1.8KG",
+  "price": 15.99,
+  "unit": "1.8 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TEA INDIA MAMRI ASSAM TEA",
+  "price": 7.99,
+  "unit": "907g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BRU INSTANT COFFEE",
+  "price": 6.99,
+  "unit": "200g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AASHIRVAAD CHAKKI ATTA 10LB",
+  "price": 7.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AASHIRVAAD CHAKKI ATTA 20LB",
+  "price": 13.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TAJ MAHAL TEA 450G",
+  "price": 5.99,
+  "unit": "450g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TAJ MAHAL TEA 900G",
+  "price": 10.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "RED LABEL NATURAL CARE",
+  "price": 6.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SUJATA CHAKKI ATTA 10LB",
+  "price": 7.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SUJATA CHAKKI ATTA 20LB",
+  "price": 14.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SUJATA ATTA MULTIGRAIN",
+  "price": 21.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SHRINATH CHAKKI ATTA",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": "HOT DEAL",
+  "category": "Grocery"
+ },
+ {
+  "name": "SUJATA GOLD ATTA",
+  "price": 17.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU SONA MASOORI",
+  "price": 13.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DECCAN IDLY RICE",
+  "price": 14.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DECCAN SONA MASOORI",
+  "price": 14.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SHRINATH SONA MASOORI",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SHRINATH IDLI RICE",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AMMA'S SONA MASOORI",
+  "price": 11.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NANDI SONA MASOORI",
+  "price": 9.99,
+  "unit": "22 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NANDI IDLI RICE",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ROYAL BASMATI RICE",
+  "price": 19.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KOHINOOR PLATINUM BASMATI",
+  "price": 12.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "GOLDEN GRAIN PREMIUM BASMATI",
+  "price": 10.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "GOLDEN GRAIN CLASSIC BASMATI",
+  "price": 9.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KITCHEN KING BASMATI",
+  "price": 10.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KOHINOOR GOLD BASMATI",
+  "price": 12.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BAVAN BASMATI RICE",
+  "price": 9.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "EVERYDAY BASMATI RICE",
+  "price": 9.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "CLASSIC BASMATI RICE",
+  "price": 10.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SONA MASOORI RICE",
+  "price": 10.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "IDLI RICE",
+  "price": 11.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "JALPUR JUWAR FLOUR",
+  "price": 3.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU ROASTED UPMA RAVA",
+  "price": 4.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU ROASTED DALIA SPLITS",
+  "price": 7.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP BESAN",
+  "price": 4.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AASHIRVAAD BESAN",
+  "price": 4.49,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU ORGANIC IDLI RAVA",
+  "price": 4.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU IDLI RAVA",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP SOUTH INDIAN IDLI RAVA",
+  "price": 1.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP SOUTH INDIAN RICE FLOUR",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SPICY WORLD SUJI",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HANS/HATHI DAL (MASOOR/CHANA/KALA CHANA/KABULI)",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": "was $4.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "SHRINATH DAL (URAD/TOOR/MOONG)",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": "was $5.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "MCVITIES DIGESTIVE COOKIES 360G",
+  "price": 3.99,
+  "unit": "2x 360g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BRITANNIA GOOD DAY",
+  "price": 4.99,
+  "unit": "600g pack",
+  "deal": "was $6.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "MCVITIES DIGESTIVE COOKIES 355G",
+  "price": 2.49,
+  "unit": "355g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PARLE ELAICHI RUSK",
+  "price": 6.99,
+  "unit": "1.092 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BIKANO SOAN PAPDI",
+  "price": 1.99,
+  "unit": "250g pack",
+  "deal": "HOT DEAL, Limit 2",
+  "category": "Grocery"
+ },
+ {
+  "name": "BRITANNIA MARIE GOLD COOKIES",
+  "price": 4.99,
+  "unit": "1.2 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "CRISPY CAKE RUSK",
+  "price": 4.99,
+  "unit": "550g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PARLE-G GOLD",
+  "price": 2.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PARLE-G",
+  "price": 2.49,
+  "unit": "799g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BRITANNIA MASKA CHASKA",
+  "price": 3.99,
+  "unit": "372g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ASHOKA JUMBO PUNJABI SAMOSA",
+  "price": 12.99,
+  "unit": "1.8 kg pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA GRATED COCONUT 310G",
+  "price": 3.49,
+  "unit": "310g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA GRATED COCONUT 930G",
+  "price": 8.99,
+  "unit": "930g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "MIRCH MASALA PLAIN PARATHA",
+  "price": 7.99,
+  "unit": "2 kg pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "CRISPY TEA RUSK",
+  "price": 1.99,
+  "unit": "200g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "BRITANNIA BUTTER COOKIES",
+  "price": 3.49,
+  "unit": "300g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA GARLIC NAAN",
+  "price": 6.99,
+  "unit": "1 kg pack",
+  "deal": "was $9.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA MALABAR PARATHA",
+  "price": 6.99,
+  "unit": "1080g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA TANDOORI NAAN",
+  "price": 6.99,
+  "unit": "1.2 kg pack",
+  "deal": "was $9.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA MALAYSIAN PLAIN PARATHA",
+  "price": 6.99,
+  "unit": "2 kg pack",
+  "deal": "was $9.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "ASHOKA ASLI PARATHA",
+  "price": 6.99,
+  "unit": "1.2 kg pack",
+  "deal": "was $9.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "DEEP BREAD PAKORA",
+  "price": 4.99,
+  "unit": "414g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "DEEP HOMESTYLE PARATHA",
+  "price": 7.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "DEEP PUNJABI SAMOSA",
+  "price": 7.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "DEEP JUMBO PUNJABI SAMOSA",
+  "price": 4.99,
+  "unit": "22.8 oz pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "DEEP TANDOORI NAAN",
+  "price": 7.99,
+  "unit": "1.2 kg pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "KAWAN PLAIN PARATHA",
+  "price": 9.99,
+  "unit": "2 kg pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "FRESH PANEER",
+  "price": 5.49,
+  "unit": "360g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "HALDIRAM'S PUNJABI SAMOSA",
+  "price": 11.99,
+  "unit": "1.4 kg pack",
+  "deal": "was $16.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "HALDIRAM'S COCTAIL SAMOSA",
+  "price": 11.99,
+  "unit": "1.4 kg pack",
+  "deal": "was $16.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "PANEER PAKODA",
+  "price": 26.99,
+  "unit": "1.6 kg pack",
+  "deal": "was $36.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "KITCHENXPRESS GRATED COCONUT",
+  "price": 2.99,
+  "unit": "312g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "TELUGU GRATED COCONUT",
+  "price": 2.99,
+  "unit": "312g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "TELUGU THATI MUNJALU",
+  "price": 4.99,
+  "unit": "300g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "TELUGU CHINTHA CHIGURU",
+  "price": 3.99,
+  "unit": "100g pack",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "BANSI GREEN PEAS",
+  "price": 2.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Frozen"
+ },
+ {
+  "name": "HAPPY LEAF ORGANIC SWEETS",
+  "price": 3.99,
+  "unit": "ea",
+  "deal": "HOT DEAL, was $7.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "AAHA PUNJABI ALOO SAMOSA",
+  "price": 9.99,
+  "unit": "1.8 kg pack",
+  "deal": "was $14.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "BIKANO RASMALAI",
+  "price": 5.99,
+  "unit": "850g pack",
+  "deal": "was $8.99",
+  "category": "Frozen"
+ },
+ {
+  "name": "TASTY FRESH PANEER BLOCK",
+  "price": 4.99,
+  "unit": "400g pack",
+  "deal": "BOGO, Limit 1, HOT DEAL",
+  "category": "Grocery"
+ },
+ {
+  "name": "SACH A2 PANEER",
+  "price": 4.99,
+  "unit": "8 oz pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SACH PANEER",
+  "price": 3.99,
+  "unit": "8 oz pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP DAHI YOGURT",
+  "price": 4.99,
+  "unit": "5 lb pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BIKANO RASGOLLA GULAB JAMUN",
+  "price": 4.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SAHIB FRESH PANEER",
+  "price": 19.99,
+  "unit": "5 lb pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SARAH WHOLE MILK",
+  "price": 3.99,
+  "unit": "1 gal",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HALDIRAM'S RASGULLA GULAB JAMUN",
+  "price": 6.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AMUL BUTTER SALTED",
+  "price": 7.99,
+  "unit": "500g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HANS PUNJABI GUR",
+  "price": 6.99,
+  "unit": "5 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP SOUTH INDIAN JAGGERY POWDER",
+  "price": 2.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "MAGGIE NOODLES",
+  "price": 3.99,
+  "unit": "560g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "CHING'S VEG HAKKA NOODLES",
+  "price": 3.49,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ZULKA PURE CANE SUGAR",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BAVAN JEERA 400G",
+  "price": 2.99,
+  "unit": "400g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BAVAN JEERA 800G",
+  "price": 5.49,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HALDIRAM'S PANI PURI KIT",
+  "price": 3.99,
+  "unit": "360g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "MAGGIE HOT & SWEET",
+  "price": 3.99,
+  "unit": "1 kg pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HAJOORI KASHMIRA MASALA JEERA",
+  "price": 16.99,
+  "unit": "24 pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DABUR REAL JUICE ALL VARIETY",
+  "price": 2.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "MAAZA JUICE (GUAVA/MANGO/LYCHEE)",
+  "price": 2.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "FROOTI MANGO DRINK",
+  "price": 8.99,
+  "unit": "27x 200ml pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PREEMA'S JUICE (MANGO/GUAVA/LYCHEE/ANAAR)",
+  "price": 3.49,
+  "unit": "2 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "MEHARBAN JUICE (MANGO/LYCHEE/GUAVA)",
+  "price": 3.99,
+  "unit": "3 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "GARVI GUJARAT BHEL MIX/SEV",
+  "price": 4.99,
+  "unit": "737g pack",
+  "deal": "was $5.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "PRABHUJI SNACKS ALL VARIETY",
+  "price": 4.99,
+  "unit": "900g pack",
+  "deal": "HOT DEAL, was $7.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "BANSI POHA THICK 2LB",
+  "price": 1.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BANSI POHA THICK 4LB",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BIKANO SNACKS ALL VARIETY",
+  "price": 5.99,
+  "unit": "1 kg pack",
+  "deal": "HOT DEAL, was $8.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "CHHEDA'S SNACKS",
+  "price": 0.99,
+  "unit": "170g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "TELUGU POHA THICK",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA SARSON KA SAAG",
+  "price": 3.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA SOYA CHAAP",
+  "price": 3.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KHAZANA SOYA CHAAP",
+  "price": 3.49,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ASHOKA SOYA CHAAP",
+  "price": 2.99,
+  "unit": "850g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "RAW ALMONDS",
+  "price": 9.99,
+  "unit": "100g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP KHAKHRA",
+  "price": 1.49,
+  "unit": "7 oz pack",
+  "deal": "was $1.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "APNI MANDI RAW PEANUTS",
+  "price": 4.99,
+  "unit": "4 lb bag",
+  "deal": "HOT DEAL",
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP RAW PEANUTS",
+  "price": 5.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "JUMBO RAW CASHEWS",
+  "price": 10.99,
+  "unit": "300g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NAYAB PREMIUM SAFFRON 1G",
+  "price": 4.99,
+  "unit": "1g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NAYAB PREMIUM SAFFRON 5G",
+  "price": 21.99,
+  "unit": "5g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KISSAN MIXED FRUIT JAM",
+  "price": 3.49,
+  "unit": "500g jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SHAN GINGER GARLIC PASTE",
+  "price": 5.99,
+  "unit": "700g jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ASHOKA GINGER GARLIC PASTE",
+  "price": 3.99,
+  "unit": "700g jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA GINGER GARLIC PASTE",
+  "price": 4.49,
+  "unit": "750g jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NANAK DESI GHEE",
+  "price": 19.99,
+  "unit": "56 oz jar",
+  "deal": "HOT DEAL",
+  "category": "Grocery"
+ },
+ {
+  "name": "MILKYMIST COW GHEE",
+  "price": 10.99,
+  "unit": "1 L jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "AMUL DESI GHEE",
+  "price": 11.99,
+  "unit": "907g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PATANJALI COW GHEE",
+  "price": 11.99,
+  "unit": "905g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA DESI GHEE",
+  "price": 44.99,
+  "unit": "120 oz jar",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BHANU COLD PRESSED PEANUT OIL",
+  "price": 13.99,
+  "unit": "2 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BHANU KACHI GHANI MUSTARD OIL",
+  "price": 4.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA MUSTARD OIL",
+  "price": 14.99,
+  "unit": "4 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "VERKA PEANUT OIL",
+  "price": 16.99,
+  "unit": "4 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "PATANJALI MUSTARD OIL",
+  "price": 5.49,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DABUR MUSTARD OIL 1L",
+  "price": 5.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DABUR MUSTARD OIL 5L",
+  "price": 19.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "OMRI SUNFLOWER OIL",
+  "price": 12.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "777 GINGELLY OIL 2L",
+  "price": 11.99,
+  "unit": "2 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "777 GINGELLY OIL 1L",
+  "price": 6.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "777 GINGELLY OIL 5L",
+  "price": 24.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "777 DIVINE DEEPAM OIL 500ML",
+  "price": 2.99,
+  "unit": "500ml bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "777 DIVINE DEEPAM OIL 1L",
+  "price": 4.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NANDI PEANUT OIL",
+  "price": 21.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NANDI SESAME OIL",
+  "price": 23.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BAVAN KESAR MANGO PULP",
+  "price": 1.99,
+  "unit": "850g can",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "CYCLE PURE POOJA OIL",
+  "price": 3.99,
+  "unit": "500ml bottle",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "MEHARBAN PITTED DATES",
+  "price": 3.99,
+  "unit": "24 oz pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP PITTED DATES",
+  "price": 3.99,
+  "unit": "24 oz pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "ATUL BAKERY DRYFRUIT KACHORI",
+  "price": 6.99,
+  "unit": "400g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "DEEP KHARI ALL VARIETY",
+  "price": 1.99,
+  "unit": "7 oz pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "NESTLE EVERYDAY POWDER",
+  "price": 11.99,
+  "unit": "850g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SHAN PICKLES ALL VARIETY",
+  "price": 3.99,
+  "unit": "1 kg jar",
+  "deal": "was $5.99",
+  "category": "Grocery"
+ },
+ {
+  "name": "SHAN RECIPE & SEASONING MIX",
+  "price": 1.79,
+  "unit": "ea",
+  "deal": "was $2.29",
+  "category": "Grocery"
+ },
+ {
+  "name": "HAPPY PANDA TAMARIND SEEDLESS",
+  "price": 2.49,
+  "unit": "400g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "HALDIRAM'S GAJAR HALWA",
+  "price": 3.99,
+  "unit": "282g pack",
+  "deal": null,
+  "category": "Sweets"
+ },
+ {
+  "name": "HALDIRAM'S KAJU DELIGHT",
+  "price": 11.99,
+  "unit": "500g pack",
+  "deal": null,
+  "category": "Sweets"
+ },
+ {
+  "name": "HALDIRAM'S MOTICHOOR LADOO",
+  "price": 4.99,
+  "unit": "360g pack",
+  "deal": null,
+  "category": "Sweets"
+ },
+ {
+  "name": "HALDIRAM'S MILK CAKE/BARFI/DODHA/PEDA",
+  "price": 5.99,
+  "unit": "340g pack",
+  "deal": null,
+  "category": "Sweets"
+ },
+ {
+  "name": "CHAOKOH COCONUT MILK",
+  "price": 1.99,
+  "unit": "13.5 oz can",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "KALYAN BHEL (FARSAN/OLI/DRY)",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BAMBINO ROASTED VERMICELLI",
+  "price": 1.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SPICY WORLD SABUDANA 2LB",
+  "price": 2.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "SPICY WORLD SABUDANA 4LB",
+  "price": 4.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "BHANU ROASTED CHANA",
+  "price": 5.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Grocery"
+ },
+ {
+  "name": "FRESH DESI MITHAI (DESI GHEE VARIETIES)",
+  "price": 11.99,
+  "unit": "lb",
+  "deal": "was $15.99",
+  "category": "Sweets"
+ },
+ {
+  "name": "FRESH DESI MITHAI (KHOYA & KAJU)",
+  "price": 11.99,
+  "unit": "lb",
+  "deal": "was $15.99",
+  "category": "Sweets"
+ },
+ {
+  "name": "FRESH DESI MITHAI (BENGALI SWEETS)",
+  "price": 11.99,
+  "unit": "lb",
+  "deal": "was $15.99",
+  "category": "Sweets"
+ },
+ {
+  "name": "DESI GHEE LADOO",
+  "price": 8.99,
+  "unit": "lb",
+  "deal": "was $11.99",
+  "category": "Sweets"
+ },
+ {
+  "name": "MILK CAKE",
+  "price": 9.99,
+  "unit": "lb",
+  "deal": "was $14.99",
+  "category": "Sweets"
+ },
+ {
+  "name": "MASKA BUN",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Bakery"
+ },
+ {
+  "name": "BUN BUTTER JAM",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Bakery"
+ },
+ {
+  "name": "CREAM JAM",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Bakery"
+ },
+ {
+  "name": "ANY BUN WITH CHAI",
+  "price": 3.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Bakery"
+ },
+ {
+  "name": "LARGE DAL OR SABZI",
+  "price": 14.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "MEDIUM DAL OR SABZI",
+  "price": 8.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY RICE HALF",
+  "price": 60,
+  "unit": "half tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY RICE FULL",
+  "price": 110,
+  "unit": "full tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY NOODLES HALF",
+  "price": 65,
+  "unit": "half tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY NOODLES FULL",
+  "price": 120,
+  "unit": "full tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY ENTREE HALF",
+  "price": 65,
+  "unit": "half tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY ENTREE FULL",
+  "price": 120,
+  "unit": "full tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY PANEER HALF",
+  "price": 75,
+  "unit": "half tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "INDO-CHINESE CATERING TRAY PANEER FULL",
+  "price": 140,
+  "unit": "full tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "TRANSPARENT MASALA DABBA",
+  "price": 9.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "BRASS TRANSPARENT MASALA DABBA",
+  "price": 29.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "SARBLOH POT SIZE 1",
+  "price": 17.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "SARBLOH BATA",
+  "price": 3.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "SARBLOH GLASS",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "SARBLOH THAAL",
+  "price": 8.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "GRINDSTONES 12X7 HAND GRINDER",
+  "price": 26.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "BRASS SOLID MASALA DABBA",
+  "price": 24.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD INDUCTION DOSA TAVA 280MM",
+  "price": 12.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD MT30 FLAT TAWA 300MM",
+  "price": 11.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD DOSA TAWA 250MM",
+  "price": 9.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE DIE-CAST TAWA 270MM",
+  "price": 26.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "FUTURA NT26 CONCAVE TAVA 26CM",
+  "price": 15.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "FUTURA NDT28 DOSA TAVA 28CM",
+  "price": 20.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STAINLESS STEEL PAV BHAJI PLATE",
+  "price": 2.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "IRON KADAI 10IN",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "MARBLE KHALBATTA SIZE 1",
+  "price": 6.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "GRANITE KHALBATTA SIZE 1",
+  "price": 6.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STEEL THALI NO.14",
+  "price": 4.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD APPACHETTY 21.5CM",
+  "price": 10.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD IKM IDLY COOKER 6 PLATE",
+  "price": 21.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STEEL PARAT",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD STOCKPOT W/ LID",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE TRI-PLY TADKA PAN",
+  "price": 10.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "LEMON SQUEEZE",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VINOD IDLY STAND 4 PLATE",
+  "price": 9.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "IKM IDLY COOKER 4 PLATE",
+  "price": 18.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "TEA / SUGAR CONTAINER",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "IKM TRI-PLY KADAI W/ LID 20CM",
+  "price": 15.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "MILTON 500ML FLASK WITH POUCH",
+  "price": 12.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "MILTON 1500 HOTPOT CASSEROLE",
+  "price": 11.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "MILTON 18LTR DUPLEX BUCKET",
+  "price": 12.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "COPPER BOTTOM PAN",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "HAMMERED KADHAI",
+  "price": 7.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STEEL JUG",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "KITCHEN PRESS",
+  "price": 7.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "SEV SANCHA",
+  "price": 6.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STAINLESS STEEL DINNER PLATE 13 INCH",
+  "price": 4.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "MILK PAN",
+  "price": 5.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "CHAKLA",
+  "price": 6.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "VELNA",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "6 PIECE KNIFE SET",
+  "price": 3.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "STEEL UTENSILS 10+ ITEMS & SIZES",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PREETHI ECO PLUS MIXER GRINDER MG138",
+  "price": 99.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "BUTTERFLY MATCHLESS MIXER GRINDER 750W",
+  "price": 99.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PREETHI BLUE LEAF PLATINUM 3-JAR MIXER GRINDER MG153",
+  "price": 109.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "BOSS EXCEL PRO 3-JAR MIXER GRINDER",
+  "price": 74.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PREETHI STEELE 3-JAR MIXER GRINDER MG206",
+  "price": 129.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "ULTRA MINI TABLE TOP 1.25L WET GRINDER",
+  "price": 169.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "ULTRA MINI T 1.25L WET GRINDER WITH TIMER",
+  "price": 169.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "ULTRA GRIND+ GOLD 2 LITER TABLE TOP WET GRINDER",
+  "price": 259.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE DELUXE STAINLESS STEEL HANDI PRESSURE COOKER 3 LITERS",
+  "price": 36.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "HAWKINS CLASSIC ALUMINUM COOKER 6.5 LITERS",
+  "price": 35.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE STEEL PRESSURE COOKER 5 LITERS",
+  "price": 29.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE STEEL PRESSURE COOKER 2 LITERS",
+  "price": 20.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE STEEL PRESSURE COOKER 7.5 LITERS",
+  "price": 38.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "PRESTIGE STEEL PRESSURE COOKER 3 LITERS",
+  "price": 23.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "HAWKINS PRESSURE COOKER 2 LITERS",
+  "price": 19.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Household"
+ },
+ {
+  "name": "OXIDIZED BAJOT (CHOWKI)",
+  "price": 9.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "12 PACK DIYA",
+  "price": 1.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "6 PACK TERACOTTA DIYA",
+  "price": 0.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "JUMBO CLAY DIYA",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "JUMBO DESIGNER DIYA",
+  "price": 1.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "12-PACK ROUND RANGOLI DIYA",
+  "price": 2.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "6-PACK ROUND DIYA",
+  "price": 1.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "4 PACK FANCY DIYA",
+  "price": 1.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "2 PACK JUMBO DIYA",
+  "price": 2.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "7-PACK MATKI WAX DIYA",
+  "price": 3.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "5 PLATE DIYA",
+  "price": 4.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "6-PACK MATKI WAX DIYA",
+  "price": 2.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "4-PACK TULSI DIYA",
+  "price": 2.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "LADOO CANDLE PACK",
+  "price": 2.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "2-PACK HATHI DIYA",
+  "price": 6.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "LAXMI PADUKA",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "9 DIYA PLATE",
+  "price": 7.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "12-PACK MATKI WAX DIYA",
+  "price": 4.99,
+  "unit": "pack",
+  "deal": null,
+  "category": "Pooja"
+ },
+ {
+  "name": "DRY FRUIT TRAYS GIFT PACKS WITH ASSORTED NUTS",
+  "price": 19.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Sweets"
+ },
+ {
+  "name": "DAILY COMBO",
+  "price": 8.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "ANY DAL OR SABZI TRAY HALF",
+  "price": 65,
+  "unit": "half tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ },
+ {
+  "name": "ANY DAL OR SABZI TRAY FULL",
+  "price": 120,
+  "unit": "full tray",
+  "deal": null,
+  "category": "Prepared Foods"
+ }
+]

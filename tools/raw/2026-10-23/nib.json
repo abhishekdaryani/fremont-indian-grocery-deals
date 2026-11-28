@@ -1,0 +1,1346 @@
+[
+  {
+    "name": "YELLOW BANANA",
+    "price": 0.39,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "YELLOW ONION",
+    "price": 0.39,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "AVOCADO",
+    "price": 0.49,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "FRESH SPINACH",
+    "price": 0.59,
+    "unit": "bunch",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "DAIKON",
+    "price": 0.69,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "GALA APPLE",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "INDIAN BITTER MELON",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "INDIAN EGGPLANT",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "MARADOL PAPAYA",
+    "price": 0.89,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "PERSIMMONS",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "RED GRAPES",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "YELLOW BELL PEPPER (HOT HOUSE)",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "CAULIFLOWER",
+    "price": 0.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "SABA GREEN BANANA",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "FRESH METHI",
+    "price": 0.99,
+    "unit": "bunch",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "ICEBERG LETTUCE",
+    "price": 1.29,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "POMEGRANATE",
+    "price": 1.49,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "INDIAN OKRA",
+    "price": 1.49,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "RED BELL PEPPER (HOT HOUSE)",
+    "price": 1.49,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "TINDORA",
+    "price": 1.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "PARVAL",
+    "price": 2.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "VEER PRASAD ATTA",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER GOLD ATTA",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MULTIGRAIN ATTA",
+    "price": 15.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB MULTIGRAIN ATTA",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AME GUJARATI SHARBATI ATTA",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "SUJATA CHAKKI ATTA",
+    "price": 13.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER BESAN",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER RICE FLOUR",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AME GUJARATI SOOJI FINE",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AME GUJARATI MAIDA",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER DHOKLA FLOUR",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER CRACKED WHEAT BIG COARSE",
+    "price": 0.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "ROYAL SONA MASOORI RICE",
+    "price": 15.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC SONA MASURI RICE",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC BROWN BASMATI RICE",
+    "price": 8.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC WHITE BASMATI RICE",
+    "price": 8.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "DAAWAT ULTIMA BASMATI RICE",
+    "price": 16.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAZOLA CORN OIL",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAZOLA CANOLA OIL",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAZOLA VEGETABLE OIL",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "DABUR MUSTARD OIL",
+    "price": 4.99,
+    "unit": "1 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "DABUR MUSTARD OIL",
+    "price": 18.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PEANUT OIL",
+    "price": 19.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SESAME OIL",
+    "price": 27.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "IDHAYAM MANTRA PEANUT OIL",
+    "price": 19.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER FENNEL SEEDS",
+    "price": 2.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER CORIANDER SEEDS",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER FLEX SEEDS",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER GREEN CARDAMON",
+    "price": 2.99,
+    "unit": "50g pack",
+    "deal": "2 For $4.99",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KASOORI METHI",
+    "price": 0.99,
+    "unit": "100g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER CHILLI POWDER EXTRA HOT",
+    "price": 3.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER CHILLI POWDER FINE",
+    "price": 3.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST KITCHEN KING MASALA",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST PAV BHAJI MASALA",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST TANDOORI CHICKEN MASALA",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST TIKHALAL CHILLI POWDER",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST GARAM MASALA",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "EVEREST CHAAT MASALA",
+    "price": 2.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MASOOR WHOLE",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER URAD GOTA",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KABULI CHANA",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PUNJABI MIX DAL",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MOONG DAL",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MOONG WHOLE",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER CHANA DAL",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER TOOR DAL",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER BLACKEYE PEAS",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MOONG WHOLE",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER URAD GOTA",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER URID WHOLE",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER VAL WHOLE",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER VAL DAL",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER URAD DAL CHILKA",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KALA CHANA",
+    "price": 3.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC CHANA DAL",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC KABULI CHANA",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC KALA CHANA",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC URAD GOTA",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC URAD DAL",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC ARHAR DAL",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC SABUT URAD",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC URAD GOTA",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC CHANA DAL",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC KALA CHANA",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC KABULI CHANA",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC URAD DAL CHILKA",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB PREMIUM RAW PEANUT",
+    "price": 4.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB GOLDEN RAISIN",
+    "price": 5.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB CASHEW SPLIT",
+    "price": 6.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB CASHEW WHOLE JUMBO W240",
+    "price": 8.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB PREMIUM CASHEW WHOLE EXTRA JUMBO W180",
+    "price": 10.99,
+    "unit": "800g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB CHAM CHAM ORANGE TRIANGLE",
+    "price": 8.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB ROASTED CHANA BURFI",
+    "price": 8.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NIB BADAM PATISA",
+    "price": 8.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PANI PURI",
+    "price": 5.99,
+    "unit": "290g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER INSTANT NOODLES",
+    "price": 0.99,
+    "unit": "280g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ORGANIC BROWN SUGAR",
+    "price": 1.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER DESI JAGGERY",
+    "price": 2.99,
+    "unit": "4.4 lb tub",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PREMIUM LEAF TEA",
+    "price": 2.99,
+    "unit": "1 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "CONTINENTAL SPECIALE",
+    "price": 4.99,
+    "unit": "100g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "CONTINENTAL XTRA",
+    "price": 5.99,
+    "unit": "100g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "COTHAS SPECIALITY BLEND",
+    "price": 5.99,
+    "unit": "500g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "BRU INSTANT",
+    "price": 4.99,
+    "unit": "200g jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI OSMANIA BISCUITS",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI SALT BISCUITS",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI CHAI BISCUITS",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI FRUIT BISCUITS",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI FRUIT & KESAR PISTA",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KARACHI KAJU & BADAM",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER GUR ATTA BISCUITS",
+    "price": 3.99,
+    "unit": "700g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SUJI BISCUITS",
+    "price": 3.99,
+    "unit": "700g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PUNJABI WHEAT BISCUITS",
+    "price": 3.99,
+    "unit": "700g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "PARROT ALOE VERA MANGO DRINK",
+    "price": 2.99,
+    "unit": "1.5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "PARROT ALOE VERA POMEGRANATE DRINK",
+    "price": 2.99,
+    "unit": "1.5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "PARROT ALOE VERA ORIGINAL DRINK",
+    "price": 2.99,
+    "unit": "1.5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "LAXMINARAYAN POTATO CHIWDA",
+    "price": 3.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "LAXMINARAYAN SPECIAL CHIWDA",
+    "price": 3.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PLAIN BHUJIA",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER ALOO BHUJIA",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MASALA BOONDI",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER BHEL PURI",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KHATTA MEETHA",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SALTED BOONDI",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BANANA CHIPS BLACK PEPPER",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BANANA CHIPS MASALA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BHADANG",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN MASALA PEANUTS",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN PATAL POHA CHIWDA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BHEL SEV NO. 0",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN SEV",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN ROASTED FUTANA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BUNDI",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN TIKHI SEV",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN GATHIYA",
+    "price": 2.49,
+    "unit": "250g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BHAVNAGRI GATHIYA",
+    "price": 2.49,
+    "unit": "250g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN ALOO BHUJIA",
+    "price": 2.49,
+    "unit": "250g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN BHEL",
+    "price": 2.99,
+    "unit": "350g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN MISAL TARRI WITH FARSAN",
+    "price": 3.29,
+    "unit": "450g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "KALYAN DRY BHEL",
+    "price": 3.49,
+    "unit": "500g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MORINGA KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PLAIN KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER DOUBLE METHI KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MULTIGRAIN JEERA KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER MASALA KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER QUINOA KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER OATS WHEAT KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KARI PATTA KHAKHRA",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": "Buy 2 Get 1 Free",
+    "category": "Grocery"
+  },
+  {
+    "name": "SINDHI BHAKHRI",
+    "price": 1.49,
+    "unit": "180g box",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "FARALI BHAKHRI",
+    "price": 1.49,
+    "unit": "180g box",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "JAGGERY BHAKHRI",
+    "price": 1.49,
+    "unit": "180g box",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "GINGER BHAKHRI",
+    "price": 1.49,
+    "unit": "180g box",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MARI BHAKHRI",
+    "price": 1.49,
+    "unit": "180g box",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "LIJJAT MOONG PAPAD",
+    "price": 1.29,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "LIJJAT JEERA PAPAD",
+    "price": 1.29,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "LIJJAT SINDHI MASALA SPECIAL PAPAD",
+    "price": 1.29,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER RAGI SEEDS",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER BAJRI WHOLE PEARL MILLET",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PEARLED LITTLE MILLET",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PEARLED BARNYARD MILLET",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER KODO WHOLE",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "HATHI GARBANZO BEANS",
+    "price": 0.69,
+    "unit": "400g can",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SOYA CHAAP",
+    "price": 3.99,
+    "unit": "850g can",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SARSO KA SAAG",
+    "price": 3.99,
+    "unit": "850g can",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "HEINZ WHITE VINEGAR",
+    "price": 1.79,
+    "unit": "473 ml bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SHREDDED COCONUT",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER PHOOL MAKHANA",
+    "price": 1.99,
+    "unit": "100g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER SOOJI SEVIYA",
+    "price": 2.99,
+    "unit": "1 kg pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AMMANANNA GRATED COCONUT",
+    "price": 2.99,
+    "unit": "1 lb bag",
+    "deal": null,
+    "category": "Frozen"
+  },
+  {
+    "name": "AMMANANNA OKRA CUTS",
+    "price": 2.99,
+    "unit": "1 lb bag",
+    "deal": null,
+    "category": "Frozen"
+  },
+  {
+    "name": "VEER MIX VEGETABLE",
+    "price": 2.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Frozen"
+  },
+  {
+    "name": "VEER BURNT GARLIC FRIED RICE",
+    "price": 2.99,
+    "unit": "284g pack",
+    "deal": null,
+    "category": "Frozen"
+  },
+  {
+    "name": "VEER ACHARI ALOO KATHI ROLL",
+    "price": 1.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Frozen"
+  },
+  {
+    "name": "SAFFRON SELECTED GRADE",
+    "price": 59.99,
+    "unit": "1 oz",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "BLANKETS",
+    "price": 29.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Household"
+  },
+  {
+    "name": "VEER FESTIVE HAMPERS",
+    "price": 7.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AMUL GHEE",
+    "price": 9.99,
+    "unit": "1 L can",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "IDHAYAM GINGELLY OIL",
+    "price": 32.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "BRIO SUNFLOWER OIL",
+    "price": 11.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "VEER GHEE",
+    "price": 24.99,
+    "unit": "1.7 L jar",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAGGI MASALA NOODLES",
+    "price": 2.99,
+    "unit": "560g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAGGI JAIN SAUCE",
+    "price": 3.49,
+    "unit": "970g bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAGGI TOMATO KETCHUP",
+    "price": 3.49,
+    "unit": "960g bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "MAGGI HOT & SWEET",
+    "price": 3.49,
+    "unit": "1 kg bottle",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "RED LABEL",
+    "price": 6.49,
+    "unit": "1 kg pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "BRU GREEN LABEL",
+    "price": 6.49,
+    "unit": "500g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "AASHIRVAAD CHAKKI",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "ROYAL BASMATI",
+    "price": 21.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "ROYAL CHEF'S SECRET",
+    "price": 11.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "SIKANDAR PEANUTS SALTED",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "NUTRELA SOYA CHUNKS",
+    "price": 1.49,
+    "unit": "220g pack",
+    "deal": null,
+    "category": "Grocery"
+  },
+  {
+    "name": "TATA IODIZED SALT",
+    "price": 0.99,
+    "unit": "1 kg pack",
+    "deal": null,
+    "category": "Grocery"
+  }
+]

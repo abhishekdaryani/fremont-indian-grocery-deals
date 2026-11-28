@@ -1,0 +1,1514 @@
+[
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Green Bell Pepper",
+  "price": 0.98,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Karela",
+  "price": 0.78,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Indian Carrot",
+  "price": 1.85,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": "3 for $1.00",
+  "name": "Cilantro",
+  "price": 1.0,
+  "unit": "bunch"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Beet Root",
+  "price": 0.75,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Ginger Regular",
+  "price": 0.89,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Broccoli",
+  "price": 0.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Cabbage",
+  "price": 0.59,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Spinach Cello",
+  "price": 1.69,
+  "unit": "ea"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Potato 10 Lb Bag",
+  "price": 2.79,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Eggplant American",
+  "price": 0.89,
+  "unit": "ea"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Corn",
+  "price": 0.79,
+  "unit": "ea"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Zucchini",
+  "price": 0.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Produce",
+  "deal": null,
+  "name": "Daikon",
+  "price": 0.59,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Gala Small Apple",
+  "price": 0.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Mexican Papaya",
+  "price": 0.85,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Red Green Grape",
+  "price": 1.99,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Mandarines",
+  "price": 1.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Pineapple",
+  "price": 2.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Fruits",
+  "deal": "3 for $1.00",
+  "name": "Oranges",
+  "price": 1.0,
+  "unit": "ea"
+ },
+ {
+  "category": "Fruits",
+  "deal": "2 for $5.00",
+  "name": "Cantaloupe",
+  "price": 5.0,
+  "unit": "ea"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Honeydew",
+  "price": 1.79,
+  "unit": "ea"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Kiwi",
+  "price": 2.49,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Pear",
+  "price": 0.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Fruits",
+  "deal": null,
+  "name": "Banana",
+  "price": 0.79,
+  "unit": "lb"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Idhayam Gingelly Oil",
+  "price": 31.99,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Dabur 1884 Pure Cow Ghee 32 Oz",
+  "price": 14.99,
+  "unit": "32 oz jar"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Laxmi Mustard Oil",
+  "price": 17.99,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Laxmi Peanut Oil",
+  "price": 22.99,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Mustard Oil",
+  "price": 14.49,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Dabur Mustard Oil",
+  "price": 18.99,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Dabur 1884 Pure Cow Ghee 16 Oz",
+  "price": 7.99,
+  "unit": "16 oz jar"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Sesame Oil 2 L",
+  "price": 9.99,
+  "unit": "2 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Saffola Oil",
+  "price": 18.49,
+  "unit": "1 gallon bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Sesame Oil 1 L",
+  "price": 4.99,
+  "unit": "1 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Amul Pure Ghee",
+  "price": 9.99,
+  "unit": "1 L tin"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Peanut Oil 2 L",
+  "price": 8.49,
+  "unit": "2 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Sesame Oil 5 L",
+  "price": 19.49,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Sunflower Oil 2 L",
+  "price": 6.99,
+  "unit": "2 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Hathi Brand Sunflower Oil 5 L",
+  "price": 14.99,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Parachute Coconut Oil",
+  "price": 4.99,
+  "unit": "555 ml bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Allegro Pure Sunflower Oil",
+  "price": 15.49,
+  "unit": "5 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Roland Olive Oil",
+  "price": 22.99,
+  "unit": "1 gallon bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Nature's Desi Ghee",
+  "price": 19.99,
+  "unit": "3.5 lb jar"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Gramiyaa Peanut Oil",
+  "price": 28.99,
+  "unit": "4.43 L bottle"
+ },
+ {
+  "category": "Oils & Ghee",
+  "deal": null,
+  "name": "Patanjali Cow Ghee",
+  "price": 11.99,
+  "unit": "1.99 lb tin"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": "2 for $5.00",
+  "name": "Parachute Coconut Milk",
+  "price": 5.0,
+  "unit": "400 ml can"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "MTR Gulab Jamun Mix",
+  "price": 4.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Nature's Fruits Soya Chaap",
+  "price": 2.99,
+  "unit": "1.87 lb can"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Kissan Jam (Mixed Fruit)",
+  "price": 3.49,
+  "unit": "500g jar"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Maggi Hot & Sweet Sauce",
+  "price": 3.79,
+  "unit": "1 kg bottle"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Nutrela Soya Chunks 1 Kg",
+  "price": 3.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "MTR Rava Idli Instant Mix",
+  "price": 2.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "LG Compounded Asafoetida Powder",
+  "price": 1.79,
+  "unit": "50g pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Knorr Soups All Flavors",
+  "price": 0.99,
+  "unit": "41g pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "MTR Poha Cup / Masala Upma Cup / Poha Khatta Meetha Cup",
+  "price": 1.99,
+  "unit": "80g pack"
+ },
+ {
+  "category": "Mixed Items",
+  "deal": null,
+  "name": "Amul Gold Milk",
+  "price": 5.99,
+  "unit": "3.78 L bottle"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "Boost",
+  "price": 4.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "Threptin Diskettes Chocolate & Lite",
+  "price": 7.99,
+  "unit": "275g pack"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "MTR Gulab Jamun Tin",
+  "price": 4.99,
+  "unit": "1 kg tin"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "MTR Sambar Powder",
+  "price": 6.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "Maggi Tomato Ketchup",
+  "price": 3.79,
+  "unit": "1 kg bottle"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "MTR Badam Drink R2D",
+  "price": 6.99,
+  "unit": "6 pack"
+ },
+ {
+  "category": "Early Deals",
+  "deal": null,
+  "name": "HB Plates 6 Compartment 40 Plates",
+  "price": 8.79,
+  "unit": "40 pack"
+ },
+ {
+  "category": "Mamra",
+  "deal": null,
+  "name": "Hathi Brand Surati Mamra",
+  "price": 1.49,
+  "unit": "400g pack"
+ },
+ {
+  "category": "Mamra",
+  "deal": null,
+  "name": "Hathi Brand Basmati Mamra",
+  "price": 1.49,
+  "unit": "400g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Tata Tea Gold",
+  "price": 7.99,
+  "unit": "900g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "3 Roses Tea",
+  "price": 5.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "3 Roses Nature Care",
+  "price": 5.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Red Label Tea 900g",
+  "price": 7.99,
+  "unit": "900g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Wagh Bakri Premium Leaf Tea",
+  "price": 6.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Tea India",
+  "price": 7.99,
+  "unit": "2 lb pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Cothas Coffee Specialty Blend",
+  "price": 4.99,
+  "unit": "454g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Red Label Natural Care",
+  "price": 8.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Bru Green Label Coffee",
+  "price": 6.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Red Label Tea 1800g",
+  "price": 15.99,
+  "unit": "1800g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Tata Premium Tea",
+  "price": 6.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Taj Mahal Tea",
+  "price": 10.75,
+  "unit": "900g pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Red Label Tea 1 Kg",
+  "price": 6.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Bru Instant Coffee",
+  "price": 6.99,
+  "unit": "200g jar"
+ },
+ {
+  "category": "Tea",
+  "deal": null,
+  "name": "Tata Agni Tea",
+  "price": 4.99,
+  "unit": "1 kg pack"
+ },
+ {
+  "category": "Nuts",
+  "deal": null,
+  "name": "ICC Raw Almond",
+  "price": 5.49,
+  "unit": "400g pack"
+ },
+ {
+  "category": "Nuts",
+  "deal": null,
+  "name": "Sikander Peanut",
+  "price": 2.99,
+  "unit": "400g pack"
+ },
+ {
+  "category": "Nuts",
+  "deal": null,
+  "name": "ICC Cashew",
+  "price": 5.99,
+  "unit": "400g pack"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Parliament Low Gi Basmati Rice",
+  "price": 13.99,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Daawat Traditional Basmati Rice",
+  "price": 17.49,
+  "unit": "12 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Laxmi Sona Masoori Rice",
+  "price": 12.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Laxmi Extra Long Basmati Rice",
+  "price": 9.79,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Kitchen King Basmati Rice",
+  "price": 18.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Shastha Sona Masoori Rice",
+  "price": 12.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Shastha Idly Rice",
+  "price": 11.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Laxmi Aged Basmati Rice",
+  "price": 9.49,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Amma's Kitchen Sona Masoori Rice",
+  "price": 11.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Royal Basmati Rice",
+  "price": 15.99,
+  "unit": "15 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Golden Grain Premium Extra Long Basmati Rice",
+  "price": 10.99,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Golden Grain Sona Masoori Rice",
+  "price": 12.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Golden Grain Classic Extra Long Grain Basmati Rice",
+  "price": 9.99,
+  "unit": "10 lb bag"
+ },
+ {
+  "category": "Basmati/Rice",
+  "deal": null,
+  "name": "Daawat Ultima Basmati Rice",
+  "price": 17.49,
+  "unit": "12 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Golden Grain Sharbati Atta",
+  "price": 14.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Sujata Gold Atta",
+  "price": 17.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Sujata Chakki Atta",
+  "price": 14.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Shrinath Chakki Atta",
+  "price": 9.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Ashirwaad Atta",
+  "price": 12.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Hathi Brand Chakki Atta",
+  "price": 12.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Atta/Flour",
+  "deal": null,
+  "name": "Golden Grain Chakki Fresh Atta",
+  "price": 11.99,
+  "unit": "20 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Masoor Dal",
+  "price": 2.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Whole Indian Masoor Dal",
+  "price": 2.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Chana Dal",
+  "price": 2.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Kala Chana",
+  "price": 2.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Garbanzo",
+  "price": 2.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Moong Dal Washed",
+  "price": 3.85,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Toor Dal",
+  "price": 3.85,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Urid Whole",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Kidney Beans",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Premium Peanuts",
+  "price": 6.49,
+  "unit": "3.5 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Laxmi Chana Dal",
+  "price": 8.49,
+  "unit": "8 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Moong Whole (Small)",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Laxmi Moong Dal",
+  "price": 10.99,
+  "unit": "8 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Laxmi Kabuli Dal",
+  "price": 8.49,
+  "unit": "8 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Hathi Brand Raw Peanuts",
+  "price": 5.49,
+  "unit": "3.5 lb bag"
+ },
+ {
+  "category": "Dals and Lentils",
+  "deal": null,
+  "name": "Laxmi Toor Dal",
+  "price": 10.99,
+  "unit": "8 lb bag"
+ },
+ {
+  "category": "Besan & Sooji",
+  "deal": null,
+  "name": "Laxmi Coarse Sooji",
+  "price": 4.49,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Besan & Sooji",
+  "deal": "2 for $5.00",
+  "name": "Laxmi Poha Thick",
+  "price": 5.0,
+  "unit": "2 lb bag"
+ },
+ {
+  "category": "Besan & Sooji",
+  "deal": null,
+  "name": "Hathi Brand Besan",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Besan & Sooji",
+  "deal": null,
+  "name": "Aashirvaad Fine Besan",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Besan & Sooji",
+  "deal": null,
+  "name": "Aashirvaad Besan",
+  "price": 4.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Grocery",
+  "deal": null,
+  "name": "Maggi Veg Atta Noodles",
+  "price": 3.99,
+  "unit": "435g pack"
+ },
+ {
+  "category": "Grocery",
+  "deal": null,
+  "name": "Top Ramen Noodles",
+  "price": 2.99,
+  "unit": "480g pack"
+ },
+ {
+  "category": "Grocery",
+  "deal": null,
+  "name": "Ching's Hakka Noodles",
+  "price": 3.49,
+  "unit": "840g pack"
+ },
+ {
+  "category": "Grocery",
+  "deal": null,
+  "name": "Chitale Bakarwadi",
+  "price": 2.99,
+  "unit": "250g pack"
+ },
+ {
+  "category": "Grocery",
+  "deal": null,
+  "name": "Maggi Noodles",
+  "price": 2.99,
+  "unit": "560g pack"
+ },
+ {
+  "category": "Spices",
+  "deal": null,
+  "name": "Hathi Brand Fennel Seeds",
+  "price": 6.99,
+  "unit": "800g pack"
+ },
+ {
+  "category": "Spices",
+  "deal": null,
+  "name": "Hathi Brand Cumin Seeds",
+  "price": 6.99,
+  "unit": "2 lb bag"
+ },
+ {
+  "category": "Spices",
+  "deal": null,
+  "name": "Hathi Brand Turmeric Powder",
+  "price": 5.99,
+  "unit": "800g pack"
+ },
+ {
+  "category": "Pastes & Condiments",
+  "deal": null,
+  "name": "Shan Ginger Paste",
+  "price": 5.99,
+  "unit": "700g jar"
+ },
+ {
+  "category": "Pastes & Condiments",
+  "deal": null,
+  "name": "Shan Garlic Paste",
+  "price": 5.99,
+  "unit": "700g jar"
+ },
+ {
+  "category": "Pastes & Condiments",
+  "deal": null,
+  "name": "Everest Ginger Garlic Paste",
+  "price": 1.99,
+  "unit": "300g jar"
+ },
+ {
+  "category": "Pastes & Condiments",
+  "deal": null,
+  "name": "Shan Ginger & Garlic Paste",
+  "price": 5.99,
+  "unit": "700g jar"
+ },
+ {
+  "category": "Frozen Foods & Sweets",
+  "deal": null,
+  "name": "Ashoka Garlic Naan",
+  "price": 5.99,
+  "unit": "1020g pack"
+ },
+ {
+  "category": "Frozen Foods & Sweets",
+  "deal": null,
+  "name": "Ashoka Plain Malaysian Paratha",
+  "price": 7.99,
+  "unit": "25 pc x 2 kg pack"
+ },
+ {
+  "category": "Frozen Foods & Sweets",
+  "deal": null,
+  "name": "Ashoka Tandoori Naan",
+  "price": 5.99,
+  "unit": "1275g pack"
+ },
+ {
+  "category": "Frozen Foods & Sweets",
+  "deal": null,
+  "name": "Maaza Fruit Drink",
+  "price": 1.99,
+  "unit": "11.16 fl oz bottle"
+ },
+ {
+  "category": "Frozen Foods & Sweets",
+  "deal": null,
+  "name": "Ashoka Punjabi Samosa",
+  "price": 11.99,
+  "unit": "25 pc pack"
+ },
+ {
+  "category": "Snacks",
+  "deal": null,
+  "name": "Laxmi Phool Makhana",
+  "price": 6.99,
+  "unit": "200g pack"
+ },
+ {
+  "category": "Beverages",
+  "deal": null,
+  "name": "Dabur Real Juice",
+  "price": 2.99,
+  "unit": "1 L bottle"
+ },
+ {
+  "category": "Beverages",
+  "deal": null,
+  "name": "Frooti Mango Tetra Pack 27 x 200 ML",
+  "price": 9.79,
+  "unit": "27 pack"
+ },
+ {
+  "category": "Beverages",
+  "deal": null,
+  "name": "Thums Up Can",
+  "price": 15.99,
+  "unit": "24 pack"
+ },
+ {
+  "category": "Snacks",
+  "deal": null,
+  "name": "McVitie's Digestive",
+  "price": 1.99,
+  "unit": "360g pack"
+ },
+ {
+  "category": "Snacks",
+  "deal": null,
+  "name": "Britannia 50-50",
+  "price": 2.99,
+  "unit": "372g pack"
+ },
+ {
+  "category": "Beverages",
+  "deal": null,
+  "name": "Limca",
+  "price": 2.99,
+  "unit": "2.25 L bottle"
+ },
+ {
+  "category": "Snacks",
+  "deal": null,
+  "name": "Britannia Goodday Cookies",
+  "price": 4.99,
+  "unit": "600g pack"
+ },
+ {
+  "category": "Snacks",
+  "deal": null,
+  "name": "Parle-G",
+  "price": 2.49,
+  "unit": "799g pack"
+ },
+ {
+  "category": "Dairy",
+  "deal": null,
+  "name": "Haldiram's Fresh Paneer 360g",
+  "price": 5.99,
+  "unit": "360g pack"
+ },
+ {
+  "category": "Dairy",
+  "deal": null,
+  "name": "Haldiram's Fresh Paneer 800g",
+  "price": 12.49,
+  "unit": "800g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Golden Cake Rusk",
+  "price": 4.99,
+  "unit": "650g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Desi Natural Dahi",
+  "price": 5.99,
+  "unit": "4 lb tub"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Patanjali Atta Cup Noodles (Chatpata)",
+  "price": 1.49,
+  "unit": "70g cup"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Patanjali Atta Cup Noodles (Yummy Masala)",
+  "price": 1.49,
+  "unit": "70g cup"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Golden Biscuits All Flavors",
+  "price": 6.99,
+  "unit": "2.5 lb pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Deep Pickle All Flavors",
+  "price": 5.49,
+  "unit": "720g jar"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Mirch Masala Malaysian Style Plain Paratha",
+  "price": 6.99,
+  "unit": "25 pc pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "A1 Idli Rava",
+  "price": 3.99,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Surati Chat Papdi",
+  "price": 2.99,
+  "unit": "200g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Telugu Idli Rava",
+  "price": 4.49,
+  "unit": "4 lb bag"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Surati Pickle All Flavors",
+  "price": 4.99,
+  "unit": "700g jar"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Haldiram Cocktail Samosa 1.4 Kg",
+  "price": 11.99,
+  "unit": "1.4 kg pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Haldiram Jumbo Aloo Tikki 1.7 Kg",
+  "price": 15.99,
+  "unit": "1.7 kg pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Patanjali Chatpata Atta Noodles",
+  "price": 1.99,
+  "unit": "240g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Ahmed Mixed Pickle",
+  "price": 4.99,
+  "unit": "1 kg jar"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Patanjali Classic Atta Noodles",
+  "price": 1.99,
+  "unit": "240g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Surati PaniPuri",
+  "price": 5.99,
+  "unit": "260g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": "2 for $7.00",
+  "name": "Dwaraka Banana Chips",
+  "price": 7.0,
+  "unit": "340g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Vidhya Pani Puri",
+  "price": 5.99,
+  "unit": "260g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Britannia Milk Rusk",
+  "price": 4.49,
+  "unit": "560g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Mimi Soya Chunk",
+  "price": 1.49,
+  "unit": "220g pack"
+ },
+ {
+  "category": "Additional Items",
+  "deal": null,
+  "name": "Pachranga Pickle",
+  "price": 1.99,
+  "unit": "800g jar"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Hathi Brand 6 Compartment Tray",
+  "price": 24.99,
+  "unit": "125 pack"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Tamicon Tamarind",
+  "price": 2.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Amul Butter Salted",
+  "price": 7.99,
+  "unit": "500g pack"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Prabhuji All Variety",
+  "price": 4.99,
+  "unit": "900g pack"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Nutrela Soya Chunk",
+  "price": 1.49,
+  "unit": "220g pack"
+ },
+ {
+  "category": "Doorbuster Sale",
+  "deal": null,
+  "name": "Deep Tandoori Naan",
+  "price": 7.99,
+  "unit": "1.2 kg pack"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Hawkins Stainless Steel 3 Ltr Pressure Cooker",
+  "price": 42.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Contura Black Pressure Cooker 3 Ltr",
+  "price": 31.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Contura Black Pressure Cooker 5 Ltr",
+  "price": 42.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Prestige Alpha Pressure Cooker 5.5 Ltr",
+  "price": 45.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Butterfly Aluminum Cooker 7.5 Liter",
+  "price": 22.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Prestige Steel Cooker 2 L",
+  "price": 21.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Prestige Aluminum Cooker 2 L",
+  "price": 19.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Prestige Aluminum Cooker 3 L",
+  "price": 21.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Prestige Steel Handi Cooker 2 L",
+  "price": 31.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "IKM Triply Kadai 24 cm",
+  "price": 24.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "IKM Triply Kadai 26 cm",
+  "price": 27.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "IKM Triply Kadai 28 cm",
+  "price": 29.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "IKM Triply Kadai 30 cm",
+  "price": 33.34,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Vinod Appam Maker with Lid",
+  "price": 9.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Vinod 3 Pcs Idli Plates",
+  "price": 6.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Vinod Kadai with Steel Lid 20 cm",
+  "price": 16.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Vinod Kadai with Steel Lid 18 cm",
+  "price": 14.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Steel Spoons",
+  "price": 2.99,
+  "unit": "6 pack"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Manchurian Plate 5 Compartment",
+  "price": 4.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Pav Bhaji Plate 3 Compartment",
+  "price": 2.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "NP Round Beaded Thali",
+  "price": 3.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Laser Rajbhog Thali",
+  "price": 2.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Ubha Dabba Small",
+  "price": 1.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Ubha Dabba Medium",
+  "price": 2.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Ubha Dabba Large",
+  "price": 3.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Ice Cream Katori Fancy Set",
+  "price": 5.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Ripple Cup",
+  "price": 1.49,
+  "unit": "25 pack"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Bowl",
+  "price": 2.25,
+  "unit": "50 pack"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Bagasse Plate 5 Compartment",
+  "price": 5.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Round Plate 7 inch",
+  "price": 1.75,
+  "unit": "25 pack"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Bagasse Plate 6 Compartment",
+  "price": 7.49,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Rectangular Plate 12 Compartment",
+  "price": 13.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Rena Knife Set",
+  "price": 3.99,
+  "unit": "ea"
+ },
+ {
+  "category": "Cookware",
+  "deal": null,
+  "name": "Veg Smart Chopper",
+  "price": 7.99,
+  "unit": "ea"
+ }
+]
