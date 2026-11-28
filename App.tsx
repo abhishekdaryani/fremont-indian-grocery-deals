@@ -7,11 +7,14 @@ import ReviewModal from './components/ReviewModal';
 
 const STORAGE_KEY_CART = 'figd_cart_v1';
 
+const ALL_STORES = 'All stores';
+
 const App: React.FC = () => {
   const [data, setData] = useState<WeekData | null>(null);
   const [loadError, setLoadError] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
+  const [selectedStore, setSelectedStore] = useState<string>(ALL_STORES);
   const [saleOnly, setSaleOnly] = useState(true);
   const [cart, setCart] = useState<CartState>({});
   const [isModalOpen, setIsModalOpen] = useState(false);
@@ -80,11 +83,13 @@ const App: React.FC = () => {
     const q = searchQuery.trim().toLowerCase();
     return catalog.filter(item => {
       if (saleOnly && !isOnSale(item)) return false;
+      // Single-store view: only items priced at that store this week
+      if (selectedStore !== ALL_STORES && !item.prices[selectedStore]) return false;
       if (selectedCategory !== 'All' && item.category !== selectedCategory) return false;
       if (q && !item.name.toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [catalog, saleOnly, selectedCategory, searchQuery, stores]);
+  }, [catalog, saleOnly, selectedCategory, selectedStore, searchQuery, stores]);
 
   const onSaleCount = useMemo(() => catalog.filter(isOnSale).length, [catalog, stores]);
 
@@ -152,6 +157,28 @@ const App: React.FC = () => {
         </div>
       </div>
 
+      {/* Store selector */}
+      <div className="bg-white border-b border-gray-100">
+        <div className="flex overflow-x-auto py-3 px-4 gap-2 no-scrollbar">
+          {[ALL_STORES, ...stores].map((s) => (
+            <button
+              key={s}
+              onClick={() => setSelectedStore(s)}
+              className={`
+                whitespace-nowrap px-4 py-2 rounded-full text-sm font-medium transition-all duration-200
+                ${
+                  selectedStore === s
+                    ? 'bg-emerald-600 text-white shadow-md transform scale-105'
+                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+                }
+              `}
+            >
+              {s}
+            </button>
+          ))}
+        </div>
+      </div>
+
       <CategoryTabs
         categories={categories}
         selectedCategory={selectedCategory}
@@ -185,6 +212,7 @@ const App: React.FC = () => {
             key={item.id}
             item={item}
             stores={stores}
+            store={selectedStore === ALL_STORES ? undefined : selectedStore}
             cartItem={cart[item.id]}
             onUpdate={updateCart}
           />
@@ -194,7 +222,11 @@ const App: React.FC = () => {
       {activeItems.length === 0 && (
         <div className="text-center py-16 text-gray-400 px-6">
           <p className="font-medium">No items match.</p>
-          <p className="text-sm mt-1">Try a different search, category, or turn off "On sale only".</p>
+          <p className="text-sm mt-1">
+            {selectedStore === ALL_STORES
+              ? 'Try a different search, category, or turn off "On sale only".'
+              : `No deals at ${selectedStore} match. Try a different search or category.`}
+          </p>
         </div>
       )}
 

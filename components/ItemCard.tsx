@@ -6,11 +6,13 @@ import { isBestPrice, fmt, equivLabel } from '../priceUtils';
 interface ItemCardProps {
   item: DealItem;
   stores: string[];
+  /** When set, show only this store's deal instead of the side-by-side comparison. */
+  store?: string;
   cartItem?: CartItem;
   onUpdate: (id: string, updates: Partial<CartItem> & { item: DealItem }) => void;
 }
 
-const ItemCard: React.FC<ItemCardProps> = ({ item, stores, cartItem, onUpdate }) => {
+const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUpdate }) => {
   const quantity = cartItem?.qty || 0;
   const isSelected = quantity > 0;
 
@@ -79,15 +81,49 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, cartItem, onUpdate })
         </h3>
       </div>
 
-      {/* Price comparison */}
-      <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 divide-y divide-gray-100">
-        {stores.map(store => {
+      {/* Price: single store deal, or side-by-side comparison */}
+      {store ? (
+        (() => {
           const sp = item.prices[store];
+          if (!sp) return null;
           const best = isBestPrice(item, stores, store);
+          const equiv = equivLabel(sp);
+          return (
+            <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 px-3 py-2.5">
+              <div className="flex items-start justify-between gap-2">
+                <div className="min-w-0">
+                  <span className="text-xs text-gray-500 font-medium">{store}</span>
+                  <div className={`text-lg font-bold leading-tight ${best ? 'text-emerald-700' : 'text-gray-800'}`}>
+                    ${fmt(sp.price)}<span className="font-medium text-gray-400 text-sm">/{sp.unit}</span>
+                  </div>
+                  {equiv && (
+                    <span className="block text-[11px] text-gray-400 font-medium">{equiv}</span>
+                  )}
+                  {sp.deal && (
+                    <span className="block text-[11px] text-amber-600 font-semibold">{sp.deal}</span>
+                  )}
+                </div>
+                {best && (
+                  <span className="shrink-0 inline-flex items-center gap-0.5 text-[10px] font-bold uppercase tracking-wide bg-emerald-100 text-emerald-700 rounded-full px-1.5 py-0.5 mt-0.5">
+                    <BadgeCheck size={11} /> Best
+                  </span>
+                )}
+              </div>
+              <span className="mt-1.5 inline-block text-[10px] font-semibold uppercase tracking-wide text-gray-400">
+                {item.category}
+              </span>
+            </div>
+          );
+        })()
+      ) : (
+      <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 divide-y divide-gray-100">
+        {stores.map(storeName => {
+          const sp = item.prices[storeName];
+          const best = isBestPrice(item, stores, storeName);
           const equiv = sp ? equivLabel(sp) : null;
           return (
-            <div key={store} className="flex items-center justify-between px-2.5 py-1.5 gap-2">
-              <span className="text-xs text-gray-500 font-medium truncate">{store}</span>
+            <div key={storeName} className="flex items-center justify-between px-2.5 py-1.5 gap-2">
+              <span className="text-xs text-gray-500 font-medium truncate">{storeName}</span>
               {sp ? (
                 <span className="text-right whitespace-nowrap">
                   <span className={`text-sm font-bold ${best ? 'text-emerald-700' : 'text-gray-700'}`}>
@@ -112,6 +148,7 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, cartItem, onUpdate })
           );
         })}
       </div>
+      )}
 
       {/* Controls */}
       <div className="mt-auto space-y-3">
