@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { X, MessageSquareWarning, Copy, BadgeCheck } from 'lucide-react';
 import { CartState } from '../types';
-import { bestPrice, lineTotal, fmt } from '../priceUtils';
+import { bestEffectivePrice, effectivePrice, lineTotal, fmt } from '../priceUtils';
 
 interface ReviewModalProps {
   isOpen: boolean;
@@ -18,13 +18,14 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
     [cart]
   );
 
-  // Per-store estimated totals (only where cart unit matches the sale unit)
+  // Per-store estimated totals (only where cart unit matches the priced
+  // unit). A store's regular shelf price fills in where it has no sale price.
   const storeTotals = useMemo(() => {
     const totals: Record<string, number> = {};
     for (const s of stores) totals[s] = 0;
     for (const ci of items) {
       for (const s of stores) {
-        const t = lineTotal(ci.qty, ci.selectedUnit, ci.item.prices[s] ?? null);
+        const t = lineTotal(ci.qty, ci.selectedUnit, effectivePrice(ci.item, s));
         if (t != null) totals[s] += t;
       }
     }
@@ -34,7 +35,7 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
   const cheapestTotal = useMemo(() => {
     let sum = 0;
     for (const ci of items) {
-      const best = bestPrice(ci.item, stores);
+      const best = bestEffectivePrice(ci.item, stores);
       const t = best ? lineTotal(ci.qty, ci.selectedUnit, best.price) : null;
       if (t != null) sum += t;
     }
@@ -53,9 +54,11 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
 
   const generateListText = () => {
     return items.map(ci => {
-      const best = bestPrice(ci.item, stores);
+      const best = bestEffectivePrice(ci.item, stores);
       let line = `[ ] ${ci.qty} ${ci.selectedUnit} ${ci.item.name}`;
-      if (best) line += ` (best: ${best.store} $${fmt(best.price.price)}/${best.price.unit})`;
+      if (best) line += best.isRegular
+        ? ` (regular: ${best.store} $${fmt(best.price.price)}/${best.price.unit})`
+        : ` (best: ${best.store} $${fmt(best.price.price)}/${best.price.unit})`;
       if (ci.note && ci.note.trim().length > 0) line += ` - Note: ${ci.note}`;
       return line;
     }).join('\n');
@@ -102,7 +105,7 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
             </div>
           ) : (
             items.map(ci => {
-              const best = bestPrice(ci.item, stores);
+              const best = bestEffectivePrice(ci.item, stores);
               const est = best ? lineTotal(ci.qty, ci.selectedUnit, best.price) : null;
               return (
                 <div key={ci.item.id} className="flex items-start gap-3 p-3 rounded-xl bg-gray-50 border border-gray-100">
@@ -112,7 +115,7 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
                     <p className="text-xs text-gray-500 mt-0.5">
                       {ci.qty} {ci.selectedUnit}
                       {best && (
-                        <> · <span className="text-emerald-700 font-medium">{best.store}</span> ${fmt(best.price.price)}/{best.price.unit}</>
+                        <> · <span className="text-emerald-700 font-medium">{best.store}</span> ${fmt(best.price.price)}/{best.price.unit}{best.isRegular && <span className="text-gray-400"> (Regular)</span>}</>
                       )}
                     </p>
                     {ci.note && (
@@ -151,7 +154,7 @@ const ReviewModal: React.FC<ReviewModalProps> = ({ isOpen, onClose, cart, stores
               <span className="text-lg font-bold text-emerald-700">${fmt(cheapestTotal)}</span>
             </div>
             <p className="text-[11px] text-gray-400 leading-snug">
-              Estimates only count items where your cart unit matches the sale unit. Prices are this week's flyer prices.
+              Estimates only count items where your cart unit matches the priced unit. Prices are this week's flyer prices; where New India Bazar has no sale price, its regular shelf price (from its order site) is used instead.
             </p>
             <button
               onClick={handleCopy}

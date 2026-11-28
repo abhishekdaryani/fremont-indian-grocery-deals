@@ -1,7 +1,7 @@
 import React from 'react';
 import { Minus, Plus, MessageSquareWarning, BadgeCheck } from 'lucide-react';
 import { DealItem, CartItem } from '../types';
-import { isBestPrice, fmt, equivLabel } from '../priceUtils';
+import { isBestPrice, fmt, equivLabel, regularPrice } from '../priceUtils';
 
 interface ItemCardProps {
   item: DealItem;
@@ -85,21 +85,28 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
       {store ? (
         (() => {
           const sp = item.prices[store];
-          if (!sp) return null;
-          const best = isBestPrice(item, stores, store);
-          const equiv = equivLabel(sp);
+          // No sale price: fall back to the regular shelf price (New India
+          // Bazar only). Regular prices never win the Best badge.
+          const rp = !sp ? regularPrice(item, store) : null;
+          const shown = sp ?? rp;
+          if (!shown) return null;
+          const best = !!sp && isBestPrice(item, stores, store);
+          const equiv = equivLabel(shown);
           return (
             <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 px-3 py-2.5">
               <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
-                  <span className="text-xs text-gray-500 font-medium">{store}</span>
-                  <div className={`text-lg font-bold leading-tight ${best ? 'text-emerald-700' : 'text-gray-800'}`}>
-                    ${fmt(sp.price)}<span className="font-medium text-gray-400 text-sm">/{sp.unit}</span>
+                  <span className="text-xs text-gray-500 font-medium">
+                    {store}{rp && <span className="text-gray-400"> · Regular price</span>}
+                  </span>
+                  <div className={`text-lg font-bold leading-tight ${rp ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
+                    {rp && <span className="text-sm font-medium text-gray-400 mr-1">Regular</span>}
+                    ${fmt(shown.price)}<span className="font-medium text-gray-400 text-sm">/{shown.unit}</span>
                   </div>
                   {equiv && (
                     <span className="block text-[11px] text-gray-400 font-medium">{equiv}</span>
                   )}
-                  {sp.deal && (
+                  {sp?.deal && (
                     <span className="block text-[11px] text-amber-600 font-semibold">{sp.deal}</span>
                   )}
                 </div>
@@ -119,8 +126,9 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
       <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 divide-y divide-gray-100">
         {stores.map(storeName => {
           const sp = item.prices[storeName];
-          const best = isBestPrice(item, stores, storeName);
-          const equiv = sp ? equivLabel(sp) : null;
+          const rp = !sp ? regularPrice(item, storeName) : null;
+          const best = !!sp && isBestPrice(item, stores, storeName);
+          const equiv = sp ? equivLabel(sp) : rp ? equivLabel(rp) : null;
           return (
             <div key={storeName} className="flex items-center justify-between px-2.5 py-1.5 gap-2">
               <span className="text-xs text-gray-500 font-medium truncate">{storeName}</span>
@@ -139,6 +147,15 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
                     <span className="mt-0.5 inline-flex items-center gap-0.5 text-[10px] font-bold uppercase tracking-wide bg-emerald-100 text-emerald-700 rounded-full px-1.5 py-0.5">
                       <BadgeCheck size={11} /> Best
                     </span>
+                  )}
+                </span>
+              ) : rp ? (
+                <span className="text-right whitespace-nowrap">
+                  <span className="text-sm font-medium text-gray-400">
+                    Regular ${fmt(rp.price)}<span className="text-gray-300">/{rp.unit}</span>
+                  </span>
+                  {equiv && (
+                    <span className="block text-[11px] text-gray-300 font-medium">{equiv}</span>
                   )}
                 </span>
               ) : (

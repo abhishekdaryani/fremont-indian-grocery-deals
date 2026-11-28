@@ -1,4 +1,18 @@
-import { DealItem, StorePrice } from './types';
+import { DealItem, RegularPrice, StorePrice } from './types';
+
+/** The one store with regular prices today (New India Bazar, via store2k.com). */
+export const REGULAR_STORE = 'New India Bazar';
+
+/** Regular (non-sale) price for a store, if the catalog carries one. */
+export function regularPrice(item: DealItem, store: string): RegularPrice | null {
+  return item.regular_prices?.[store] ?? null;
+}
+
+/** Effective price for cart math: the sale price when the store has one,
+ *  else that store's regular price. */
+export function effectivePrice(item: DealItem, store: string): StorePrice | RegularPrice | null {
+  return item.prices[store] ?? regularPrice(item, store);
+}
 
 export interface BestPrice {
   store: string;
@@ -6,7 +20,8 @@ export interface BestPrice {
 }
 
 /** Cheapest price among the stores, comparing stdPrice within the same stdUnit.
- *  Uses the stdUnit that most stores quote in (ties broken by first-seen). */
+ *  Uses the stdUnit that most stores quote in (ties broken by first-seen).
+ *  Sale prices only — regular prices never compete for the Best badge. */
 export function bestPrice(item: DealItem, stores: string[]): BestPrice | null {
   const entries = stores
     .map(store => ({ store, price: item.prices[store] ?? null }))
@@ -33,6 +48,25 @@ export function bestPrice(item: DealItem, stores: string[]): BestPrice | null {
 export function isBestPrice(item: DealItem, stores: string[], store: string): boolean {
   const best = bestPrice(item, stores);
   return best != null && best.store === store;
+}
+
+export interface EffectiveBest {
+  store: string;
+  price: StorePrice;
+  /** True when the price is the regular shelf price, not a sale price. */
+  isRegular: boolean;
+}
+
+/** Cheapest price for cart totals: the cheapest sale price across stores,
+ *  falling back to the regular price only when the item has no sale price
+ *  at any store. Regular prices never win the Best badge — this is only
+ *  for totals, so a regular-only item still gets an estimate. */
+export function bestEffectivePrice(item: DealItem, stores: string[]): EffectiveBest | null {
+  const best = bestPrice(item, stores);
+  if (best) return { ...best, isRegular: false };
+  const rp = regularPrice(item, REGULAR_STORE);
+  if (!rp) return null;
+  return { store: REGULAR_STORE, price: rp, isRegular: true };
 }
 
 /** Estimated line total, only when the cart unit matches the advertised sale unit. */

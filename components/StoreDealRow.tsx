@@ -1,7 +1,7 @@
 import React from 'react';
 import { Minus, Plus, BadgeCheck } from 'lucide-react';
 import { DealItem, CartItem } from '../types';
-import { isBestPrice, fmt, equivLabel } from '../priceUtils';
+import { isBestPrice, fmt, equivLabel, regularPrice } from '../priceUtils';
 
 interface StoreDealRowProps {
   item: DealItem;
@@ -15,21 +15,30 @@ interface StoreDealRowProps {
  * Compact one-line deal row for the single-store view: emoji + name,
  * this store's price/unit (with deal text and per-unit equivalent), Best
  * badge, and a small add button that becomes a qty stepper once in cart.
- * One row per deduped product; rows are grouped by category in App.
+ * When the store has no sale price for the item, the regular shelf price
+ * (New India Bazar only) is shown in grey as "Regular $X/unit" instead —
+ * it never wins the Best badge. One row per deduped product; rows are
+ * grouped by category in App.
  */
 const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartItem, onUpdate }) => {
   const quantity = cartItem?.qty || 0;
   const sp = item.prices[store];
-  if (!sp) return null;
-  const best = isBestPrice(item, stores, store);
-  const equiv = equivLabel(sp);
+  // No sale price: fall back to the regular shelf price (New India Bazar
+  // only). Regular prices never win the Best badge.
+  const rp = !sp ? regularPrice(item, store) : null;
+  const shown = sp ?? rp;
+  if (!shown) return null;
+  const best = !!sp && isBestPrice(item, stores, store);
+  const equiv = equivLabel(shown);
 
   const handleIncrement = (e: React.MouseEvent) => {
     e.stopPropagation();
     onUpdate(item.id, {
       item,
       qty: quantity + 1,
-      selectedUnit: cartItem?.selectedUnit || item.units[0],
+      // default to the unit actually displayed in this row, so the cart
+      // line prices at this store (sale unit, or regular unit)
+      selectedUnit: cartItem?.selectedUnit || shown.unit,
       note: cartItem?.note || ''
     });
   };
@@ -40,7 +49,7 @@ const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartIt
     onUpdate(item.id, {
       item,
       qty: quantity - 1,
-      selectedUnit: cartItem?.selectedUnit || item.units[0],
+      selectedUnit: cartItem?.selectedUnit || shown.unit,
       note: cartItem?.note || ''
     });
   };
@@ -62,7 +71,7 @@ const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartIt
             </span>
           )}
         </div>
-        {sp.deal && (
+        {sp?.deal && (
           <span className="block text-[11px] text-amber-600 font-semibold truncate">{sp.deal}</span>
         )}
         {equiv && (
@@ -71,8 +80,9 @@ const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartIt
       </div>
 
       <div className="text-right shrink-0">
-        <div className={`text-sm font-bold whitespace-nowrap ${best ? 'text-emerald-700' : 'text-gray-800'}`}>
-          ${fmt(sp.price)}<span className="font-medium text-gray-400">/{sp.unit}</span>
+        <div className={`text-sm font-bold whitespace-nowrap ${rp ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
+          {rp && <span className="font-medium text-gray-400">Regular </span>}
+          ${fmt(shown.price)}<span className="font-medium text-gray-400">/{shown.unit}</span>
         </div>
       </div>
 

@@ -1,6 +1,7 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { ShoppingCart, Search, Tag } from 'lucide-react';
 import { CartState, CartItem, DealItem, WeekData } from './types';
+import { regularPrice } from './priceUtils';
 import CategoryTabs from './components/CategoryTabs';
 import ItemCard from './components/ItemCard';
 import StoreDealRow from './components/StoreDealRow';
@@ -83,9 +84,13 @@ const App: React.FC = () => {
   const activeItems = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return catalog.filter(item => {
-      if (saleOnly && !isOnSale(item)) return false;
-      // Single-store view: only items priced at that store this week
-      if (selectedStore !== ALL_STORES && !item.prices[selectedStore]) return false;
+      // "On sale only" applies to the comparison view. A store view lists
+      // everything priced at that store — sale prices plus, at New India
+      // Bazar, regular shelf prices — so the toggle is ignored there.
+      if (saleOnly && selectedStore === ALL_STORES && !isOnSale(item)) return false;
+      // Single-store view: items priced at that store this week — a sale
+      // price, or (New India Bazar only) a regular shelf price.
+      if (selectedStore !== ALL_STORES && !item.prices[selectedStore] && !regularPrice(item, selectedStore)) return false;
       if (selectedCategory !== 'All' && item.category !== selectedCategory) return false;
       if (q && !item.name.toLowerCase().includes(q)) return false;
       return true;
@@ -95,6 +100,10 @@ const App: React.FC = () => {
   const onSaleCount = useMemo(() => catalog.filter(isOnSale).length, [catalog, stores]);
 
   const isStoreView = selectedStore !== ALL_STORES;
+
+  // True when the selected store view mixes regular-only items in with the
+  // deals (New India Bazar today), so the group count says "items" not "deals".
+  const storeHasRegulars = isStoreView && catalog.some(i => regularPrice(i, selectedStore) != null);
 
   // Single-store view: active deals grouped by category (catalog order),
   // items sorted by name within each group. The category filter and search
@@ -204,9 +213,9 @@ const App: React.FC = () => {
         onSelectCategory={setSelectedCategory}
       />
 
-      {/* Sale-only toggle — comparison view only. In a store view every
-          listed item is on sale at that store by definition, so the
-          toggle would be a no-op there. */}
+      {/* Sale-only toggle — comparison view only. A store view lists
+          everything priced at that store (sale prices plus, at New India
+          Bazar, regular shelf prices), so the toggle would be a no-op there. */}
       <div className="px-4 pt-3 flex items-center justify-between">
         <p className="text-sm text-gray-500">
           {activeItems.length} item{activeItems.length !== 1 ? 's' : ''}
@@ -237,7 +246,7 @@ const App: React.FC = () => {
               <h2 className="flex items-baseline gap-2 px-1 pb-1.5 text-sm font-bold text-gray-700">
                 {group.category}
                 <span className="text-xs font-medium text-gray-400">
-                  {group.items.length} deal{group.items.length !== 1 ? 's' : ''}
+                  {group.items.length} {storeHasRegulars ? 'item' : 'deal'}{group.items.length !== 1 ? 's' : ''}
                 </span>
               </h2>
               <div className="bg-white rounded-xl border border-gray-200 overflow-hidden divide-y divide-gray-100">

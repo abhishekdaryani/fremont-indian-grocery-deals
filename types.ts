@@ -13,6 +13,22 @@ export interface StorePrice {
   pack?: string;
 }
 
+/** Regular (non-sale) shelf price from a store's order site, e.g. store2k.com.
+ *  Same shape as StorePrice minus deal/pack, plus stock status. Shown even
+ *  when the order site lists the item out of stock. Never a "Best" price. */
+export interface RegularPrice {
+  /** Shelf price, e.g. 4.39 */
+  price: number;
+  /** Shelf unit label, e.g. "lb", "10 lb bag" */
+  unit: string;
+  /** Normalized comparable unit, e.g. "lb", "100g" */
+  stdUnit: string;
+  /** Price per stdUnit, for cross-store comparison */
+  stdPrice: number;
+  /** Whether the order site lists it in stock */
+  available: boolean;
+}
+
 export interface DealItem {
   id: string;
   name: string;
@@ -22,6 +38,9 @@ export interface DealItem {
   units: string[];
   /** Price per store name; null = not on sale at that store this week */
   prices: Record<string, StorePrice | null>;
+  /** Regular (non-sale) prices by store name, from the store's order site.
+   *  Only New India Bazar has one today (store2k.com). */
+  regular_prices?: Record<string, RegularPrice>;
 }
 
 export interface WeekData {

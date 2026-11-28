@@ -9,10 +9,16 @@ Usage:
 Each raw file is a JSON array of {"name": str, "price": float, "unit": str,
 "deal": str|None}. Missing raw files are skipped (store gets no prices).
 
-Union semantics: items ever seen stay in the catalog; only prices refresh.
-Items not on sale this week keep prices = null for every store.
+Regular prices (optional): --store2k tools/raw/<date>/store2k.json adds a
+separate regular_prices field from New India Bazar's order site (store2k.com,
+a public Shopify products.json feed). Matching is any-brand: a regular price
+from any brand of the same product counts. Regular prices are shown even when
+store2k lists the item out of stock, and they never compete for the Best
+badge (the app enforces that). Without --store2k, any regular_prices already
+in --prev are carried over unchanged.
 """
 import argparse, json, re, unicodedata
+from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
 STORES = ["New India Bazar", "India Cash & Carry", "ApnaMandi"]
@@ -753,6 +759,315 @@ def parse_unit(price: float, unit: str, deal: str | None):
     # fallback: keep as-is
     return unit.strip() or "ea", unit.strip() or "ea", round(price, 3), deal, None
 
+# ------------------------------------------------------- store2k regulars
+# Regular (non-sale) prices from New India Bazar's order site, store2k.com
+# (Shopify products.json feed, fetched by tools/fetch_store2k.py).
+#
+# Matching: store2k titles are brand-specific ("Laxmi Sona Masoori Rice
+# 20LB") while catalog items are deduped ("Sona Masoori Rice"). We normalize
+# both sides (strip brand + pack size, singularize, fix misspellings) and
+# match on token-set equality in three tiers:
+#   A  same brand + exact product key
+#   B  any brand + exact product key
+#   C  any brand + loose key (qualifiers dropped: RICE, ORGANIC, KARELA,
+#      ROOT, GUJARATI, PREMIUM, INSTANT, MIX, CLASSIC, TRADITIONAL, ULTIMA;
+#      "SOUTH INDIAN" phrase dropped; "WHOLE WHEAT" == "CHAKKI")
+# plus an explicit OVERRIDES table for judgment calls (grade-claim basmatis,
+# flyer-alias alignment). Pack sizes must agree within 8% when the catalog
+# item has an explicit size. Variant ranking: per-lb first for Produce (a
+# bulk bag's $/lb can undercut the per-lb shelf price), then unit-size match,
+# then non-organic, then smaller pack, then cheapest stdPrice.
+# Out-of-stock variants are kept: the price is the in-store shelf price.
+# The field written is separate from sale prices and never affects the Best
+# badge (the app only uses it as a display / cart-total fallback).
+
+# store2k product-title brands (first tokens), kept in sync with the titles
+# actually seen on store2k. Brand words are never singularized.
+STORE2K_BRANDS_2 = {"GOLDEN GRAIN", "HATHI BRAND", "KITCHEN XPRESS", "SPICY WORLD",
+                    "MIRCH MASALA", "BROOKE BOND", "HAPPY PANDA", "NEW INDIA BAZAR",
+                    "GRAND SWEETS", "HALDIRAMS", "APNI MANDI", "TEA INDIA",
+                    "ROYAL CHEFS", "DAILY DELIGHT", "TOP RAMEN", "CAPTAIN COOK",
+                    "HAPPY LEAF", "KITCHEN KING", "AMMAS KITCHEN", "ANNAMS KITCHEN"}
+STORE2K_BRANDS_1 = {"AASHIRVAAD", "SUJATA", "LAXMI", "VEER", "SHASTHA", "ROYAL", "NIB",
+                    "BANSI", "DEEP", "AMUL", "PATANJALI", "KHAZANA", "EVEREST", "MTR",
+                    "BRITANNIA", "PARLE", "BIKANO", "ASHOKA", "SURATI", "TATA", "TAJ",
+                    "MAGGI", "SHAN", "KISSAN", "DABUR", "VERKA", "NANAK", "BAVAN",
+                    "TELUGU", "DECCAN", "SHRINATH", "AMMAS", "NANDI", "KOHINOOR",
+                    "SIKANDER", "SIKANDAR", "HANS", "PRAN", "KAWAN", "MEHARBAN",
+                    "CHAOKOH", "NESTLE", "BRU", "THUMS", "KITCHENXPRESS", "HATHI",
+                    "WAGH", "BAKRI", "COTHAS", "ZEBRA", "ZAFARANI", "INDIA", "GATE",
+                    "SHER", "VRUDHI", "SGB", "BALAJI", "CONTADINA", "HEINZ",
+                    "KNORR", "LAYS", "DELIGHT", "MAGGIE", "CHINGS",
+                    "TAMICON", "BAMBINO", "BHANU", "CYCLE", "ATUL",
+                    "KARACHIS", "CRISPY", "SHEETAL", "SARAH", "SACH",
+                    "TASTY", "SAHIB", "MILKYMIST", "GRAMIYAA",
+                    "DWARAKA", "MIMI", "NUTRELA", "PRESTIGE", "KALVERTS",
+                    "HEM", "ZED", "HAPPY", "GHAR", "MDH", "MANTRA",
+                    "CLOVER", "PACHRANGA", "AACHI", "GODREJ", "HORIZON", "GANESH",
+                    "GANGA", "PARACHUTE", "LIJJAT", "NYLE", "GOPI", "SHEEL",
+                    "KAROUN", "CHAKRA", "BADSHAH", "DIYA", "MEERA", "CRYSTAL",
+                    "GOPAL", "SWAD", "DHANRAJ", "BRAR", "DINOS", "MORTON",
+                    "SAFFOLA", "FORTUNE", "DHARA", "SUN", "GEMINI", "LOHANA",
+                    "AME", "AMMANANNA", "A1", "AI", "DAAWAT", "EVERYDAY", "CLASSIC",
+                    "FALAK", "RAVI", "VADILAL", "JALPUR"}
+_STORE2K_BRAND_WORDS = {w for b in STORE2K_BRANDS_1 | STORE2K_BRANDS_2 for w in b.split()}
+
+_STORE2K_SIZE_RE = re.compile(
+    r"\(\s*[^)]*\d[^)]*\)|\b\d+(?:\.\d+)?\s*(?:LB|LBS|KG|G|GM|GMS|ML|LTR|LTRS|L|OZ|FL\s*OZ|PC|PCS|CT|BUNCH|PACKET|PACK)\b"
+    r"(?:\s*(?:BAG|PACK))?|\b\d+\s*(?:PACK|PC|PCS|PLATES)\b|\b2X\b", re.I)
+_STORE2K_SIZE_EXTRACT = re.compile(r"(\d+(?:\.\d+)?)\s*(LB|LBS|KG|G|GM|GMS|ML|LTR|LTRS|L|OZ|PC|PCS|BUNCH|PACKET|PACK)\b", re.I)
+_STORE2K_GRAMS = {"LB": 453.592, "LBS": 453.592, "KG": 1000.0, "G": 1.0, "GM": 1.0,
+                  "GMS": 1.0, "ML": 1.0, "LTR": 1000.0, "LTRS": 1000.0, "L": 1000.0, "OZ": 28.3495}
+_STORE2K_DROPPABLE = {"RICE", "ORGANIC", "KARELA", "ROOT", "GUJARATI", "PREMIUM",
+                      "INSTANT", "MIX", "CLASSIC", "TRADITIONAL", "ULTIMA"}
+_STORE2K_ALWAYS_DROP = {"WITH", "OF", "AND", "THE", "REGULAR", "EACH", "FRESH"}
+_STORE2K_SYNONYMS = {"SERANO": "SERRANO", "CHILLY": "CHILLI", "XTRA": "EXTRA",
+                     "BEETROOT": "BEET", "MELON": "GOURD", "IDLY": "IDLI", "EX": "EXTRA",
+                     "JUWAR": "JOWAR"}
+# explicit catalog item -> store2k product title (judgment calls, reviewable)
+STORE2K_OVERRIDES = {
+    "Banana": "Banana Yellow 1 LB",  # flyer alias BANANA YELLOW -> Banana
+    "Veer 1121 Classic Basmati Rice": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Golden Grain Classic Extra Long Basmati Rice 10Lb": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Golden Grain Classic Extra Long Grain Basmati Rice 20Lb": "Veer Classic 1121 Xtra Long Grain Basmati Rice 20 LB",
+    "Golden Grain Classic Long Grain Basmati": "Veer Basmati Rice 10 LB",
+    "Hathi Brand Extra Long Grain Basmati Rice": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Hathi Brand Extra Long Grain Basmati Rice 10 Lb": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Golden Grain Premium Long Grain Basmati": "Veer Basmati Rice 10 LB",
+    "Falak Extreme Basmati Rice": "Veer Basmati Rice 10 LB",
+    # grade-claim basmatis: the claim (aged / extra-long / gold / platinum /
+    # low-GI / "new edition") is a line label, not a different rice variety.
+    "Laxmi Aged Basmati Rice 10 Lb": "Veer Basmati Rice 10 LB",
+    "Laxmi Extra Long Basmati 10 Lb": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Laxmi Extra Long Basmati Rice": "Veer Classic 1121 Xtra Long Grain Basmati Rice 10 LB",
+    "Kohinoor Gold Basmati": "Veer Basmati Rice 10 LB",
+    "Kohinoor Platinum Basmati": "Veer Basmati Rice 10 LB",
+    "Parliament Low Gi Basmati Rice": "Veer Basmati Rice 10 LB",
+    "Royal Basmati (New Edition)": "Veer Basmati Rice 10 LB",
+}
+
+def _s2k_fold(text: str) -> str:
+    s = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode()
+    return s.upper().replace("'", "")
+
+def _s2k_tokens(text: str) -> list:
+    s = _s2k_fold(text)
+    s = s.replace("&", " AND ")
+    s = re.sub(r"[^A-Z0-9 ]+", " ", s)
+    out = []
+    for t in s.split():
+        if t in _STORE2K_ALWAYS_DROP or t.isdigit() or len(t) == 1:
+            continue
+        t = _STORE2K_SYNONYMS.get(t, t)
+        # never singularize a brand word (AMMAS, CHINGS, ... are possessives)
+        if t not in _STORE2K_BRAND_WORDS:
+            if t.endswith("IES") and len(t) > 4:
+                t = t[:-3] + "Y"
+            elif t.endswith("OES") and len(t) > 4:
+                t = t[:-2]
+            elif t.endswith("S") and len(t) > 3 and not t.endswith(("SS", "US")):
+                t = t[:-1]
+        out.append(t)
+    # phrase rules: WHOLE WHEAT FLOUR == CHAKKI ATTA; WHOLE WHEAT == CHAKKI
+    res = []
+    i = 0
+    while i < len(out):
+        if out[i:i + 3] == ["WHOLE", "WHEAT", "FLOUR"]:
+            res += ["CHAKKI", "ATTA"]
+            i += 3
+        elif out[i:i + 2] == ["WHOLE", "WHEAT"]:
+            res.append("CHAKKI")
+            i += 2
+        else:
+            res.append(out[i])
+            i += 1
+    return res
+
+def _s2k_strip_size(text: str) -> str:
+    return _STORE2K_SIZE_RE.sub(" ", _s2k_fold(text))
+
+def _s2k_extract_size_grams(text: str):
+    m = None
+    for m in _STORE2K_SIZE_EXTRACT.finditer(_s2k_fold(text)):
+        pass
+    if not m:
+        return None, None
+    qty, unit = float(m.group(1)), m.group(2).upper()
+    if unit in ("PC", "PCS", "BUNCH", "PACKET", "PACK"):
+        return None, f"{qty:g} {unit.lower()}"
+    return qty * _STORE2K_GRAMS[unit], None
+
+def _s2k_brand_and_rest(text: str):
+    toks = _s2k_tokens(_s2k_strip_size(text))
+    joined = " ".join(toks)
+    for b in sorted(STORE2K_BRANDS_2, key=len, reverse=True):
+        if joined.startswith(b):
+            return b, joined[len(b):].strip()
+    if toks and toks[0] in STORE2K_BRANDS_1:
+        return toks[0], " ".join(toks[1:])
+    return None, joined
+
+def _s2k_loose_tokens(toks: list) -> list:
+    """Drop loose qualifiers + the SOUTH INDIAN phrase."""
+    out = []
+    i = 0
+    while i < len(toks):
+        if toks[i] == "SOUTH" and i + 1 < len(toks) and toks[i + 1] == "INDIAN":
+            i += 2
+            continue
+        if toks[i] not in _STORE2K_DROPPABLE:
+            out.append(toks[i])
+        i += 1
+    return out
+
+def _s2k_keys(name: str):
+    brand, rest = _s2k_brand_and_rest(name)
+    strict = frozenset(_s2k_tokens(rest))
+    loose = frozenset(_s2k_loose_tokens(_s2k_tokens(rest)))
+    g, cnt = _s2k_extract_size_grams(name)
+    return brand, strict, loose, g, cnt
+
+def _s2k_unit_for(entry) -> str:
+    """Synthesize a parse_unit-friendly unit from the title's size token
+    (authoritative; store2k's grams field is wrong for some products)."""
+    title = entry["product"]
+    m = None
+    for m in _STORE2K_SIZE_EXTRACT.finditer(_s2k_fold(title)):
+        pass
+    if m:
+        qty, unit = float(m.group(1)), m.group(2).upper()
+        if unit in ("LB", "LBS"):
+            return "lb" if qty == 1 else f"{qty:g} lb bag"
+        if unit in ("KG",):
+            return f"{qty:g} kg pack"
+        if unit in ("G", "GM", "GMS"):
+            return f"{qty:g}g pack"
+        if unit in ("ML",):
+            return f"{qty:g} ml bottle"
+        if unit in ("LTR", "LTRS", "L"):
+            return f"{qty:g} L bottle"
+        if unit in ("OZ",):
+            return f"{qty:g} oz pack"
+        if unit == "BUNCH":
+            return "bunch"
+        return "ea"
+    g = entry.get("grams") or 0
+    if g <= 0:
+        return "ea"
+    if abs(g - 454) < 30:
+        return "lb"
+    if g >= 100:
+        return f"{g:.0f}g pack"
+    return "ea"
+
+def _s2k_size_compatible(item_g, var_g):
+    if item_g is None or var_g is None:
+        return True
+    return abs(var_g - item_g) / max(item_g, 1) <= 0.08
+
+def _s2k_unit_sizes_of(item):
+    sizes = set()
+    for u in item.get("units", []):
+        ug, _ = _s2k_extract_size_grams(u)
+        if ug:
+            sizes.add(round(ug))
+        elif u.strip().lower() in ("lb",):
+            sizes.add(454)
+    return sizes
+
+def apply_store2k(items: list, store2k_path: str) -> dict:
+    """Match store2k regular prices onto catalog items in place.
+
+    Returns {"matched": int, "tiers": {"A": n, "B": n, "C": n, "OVERRIDE": n}}.
+    Items that lose their match (delisted on store2k) drop the field.
+    """
+    raw = json.load(open(store2k_path))
+    entries = raw["entries"] if isinstance(raw, dict) else raw
+
+    cat_idx = []
+    for it in items:
+        brand, strict, loose, g, cnt = _s2k_keys(it["name"])
+        cat_idx.append({"item": it, "brand": brand, "strict": strict, "loose": loose,
+                        "size_g": g, "count": cnt})
+
+    s2k_idx = []
+    for e in entries:
+        try:
+            price = float(e["price"])
+        except (TypeError, ValueError, KeyError):
+            continue
+        brand, strict, loose, g, cnt = _s2k_keys(e["product"])
+        if g is None and e.get("grams"):
+            g = float(e["grams"])
+        unit = _s2k_unit_for(e)
+        adv, std_unit, std_price, _deal, _pack = parse_unit(price, unit, None)
+        s2k_idx.append({"entry": e, "brand": brand, "strict": strict, "loose": loose,
+                        "size_g": g, "count": cnt, "adv_unit": adv,
+                        "std_unit": std_unit, "std_price": std_price})
+
+    by_strict: dict = defaultdict(list)
+    by_loose: dict = defaultdict(list)
+    by_title: dict = {}
+    for s in s2k_idx:
+        if s["strict"]:
+            by_strict[s["strict"]].append(s)
+        if s["loose"]:
+            by_loose[s["loose"]].append(s)
+        by_title[s["entry"]["product"]] = s
+
+    def pick(pool, ci):
+        usizes = _s2k_unit_sizes_of(ci["item"])
+        is_produce = ci["item"]["category"] == "Produce"
+        def rank(s):
+            per_lb = 0 if (is_produce and s["size_g"] and abs(s["size_g"] - 454) < 30) else 1
+            unit_match = 0 if (s["size_g"] and round(s["size_g"]) in usizes) else 1
+            organic = 0 if "ORGANIC" not in s["entry"]["product"].upper() else 1
+            return (per_lb, unit_match, organic, s["size_g"] or 0, s["std_price"])
+        return sorted(pool, key=rank)[0]
+
+    def match_item(ci):
+        name = ci["item"]["name"]
+        if name in STORE2K_OVERRIDES:
+            s = by_title.get(STORE2K_OVERRIDES[name])
+            if s and _s2k_size_compatible(ci["size_g"], s["size_g"]):
+                return "OVERRIDE", s
+        for tier in ("A", "B", "C"):
+            if tier == "A":
+                pool = [s for s in by_strict.get(ci["strict"], [])
+                        if ci["brand"] and s["brand"] == ci["brand"]]
+            elif tier == "B":
+                pool = by_strict.get(ci["strict"], [])
+            else:
+                pool = by_loose.get(ci["loose"], [])
+            pool = [s for s in pool if _s2k_size_compatible(ci["size_g"], s["size_g"])]
+            if not pool:
+                continue
+            return tier, pick(pool, ci)
+        return None, None
+
+    tiers = {"A": 0, "B": 0, "C": 0, "OVERRIDE": 0}
+    matched = 0
+    for ci in cat_idx:
+        tier, ch = match_item(ci)
+        item = ci["item"]
+        item.pop("regular_prices", None)
+        if not ch:
+            continue
+        e = ch["entry"]
+        item["regular_prices"] = {"New India Bazar": {
+            "price": round(float(e["price"]), 2),
+            "unit": ch["adv_unit"],
+            "stdUnit": ch["std_unit"],
+            "stdPrice": ch["std_price"],
+            "available": bool(e.get("available", True)),
+        }}
+        # the regular unit must be pickable in the cart, or totals can't match it
+        if ch["adv_unit"] not in item["units"]:
+            item["units"] = sorted(set(item["units"]) | {ch["adv_unit"]})
+        tiers[tier] += 1
+        matched += 1
+    return {"matched": matched, "tiers": tiers}
+
 # ------------------------------------------------------------------- merge
 def main():
     ap = argparse.ArgumentParser()
@@ -762,6 +1077,9 @@ def main():
     ap.add_argument("--apna", default=None)
     ap.add_argument("--sale-label", required=True)
     ap.add_argument("--out", required=True)
+    ap.add_argument("--store2k", default=None,
+                    help="store2k raw JSON (tools/raw/<date>/store2k.json); "
+                         "recomputes regular_prices, else carries them over")
     a = ap.parse_args()
 
     prev_items: dict[str, dict] = {}
@@ -849,6 +1167,9 @@ def main():
             "units": units,
             "prices": prices,
         })
+        # carry over regular prices when this run has no fresh store2k file
+        if a.store2k is None and iid in prev_items and prev_items[iid].get("regular_prices"):
+            items[-1]["regular_prices"] = prev_items[iid]["regular_prices"]
 
     # category order for stable display
     cat_order = ["Produce", "Dairy & Frozen", "Rice, Flour & Grains", "Dals, Beans & Lentils",
@@ -857,6 +1178,10 @@ def main():
 
     from zoneinfo import ZoneInfo
     pacific = ZoneInfo("America/Los_Angeles")  # correct PDT/PST offset by date
+    if a.store2k:
+        stats = apply_store2k(items, a.store2k)
+        print(f"store2k regular prices: {stats['matched']}/{len(items)} items "
+              f"(tiers {stats['tiers']})")
     out = {
         "updated_at": datetime.now(pacific).isoformat(timespec="minutes"),
         "sale_label": a.sale_label,
