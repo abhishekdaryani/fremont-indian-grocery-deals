@@ -575,6 +575,27 @@ ALIASES = {
     "LONG GREEN BEANS": "Long Beans",
     "LOOSE CARROT": "Carrot",
     "MANDARIN WITH LEAVES": "Mandarin With Leaf",
+    # --- added 2026-12-04: size-less / "Family Pack" / spelling variants
+    "MINT FRESH": "Mint",  # ICC "Mint Fresh" bunch = Mint
+    "ASHOKA GARLIC NAAN FAMILY PACK": "Ashoka Garlic Naan",  # ICC 1020g FP = same size
+    "ASHOKA PLAIN MALAYSIAN PARATHA FAMILY PACK": "Ashoka Malaysian Plain Paratha",  # ICC 25 pc FP
+    "ASHOKA TANDOORI NAAN FAMILY PACK": "Ashoka Tandoori Naan",  # ICC 1275g FP
+    "AHMED MIXED AND MANGO PICKLE": "Ahmed Mixed & Mango Pickle",  # "and" vs "&"
+    "VEER ORGANIC WHITE RICE": "Veer Organic White Basmati Rice",  # NIB shorthand, same 10 lb $8.99
+    "ASHOKA TANDOORI GARLIC NAN FP": "Ashoka Tandoori Garlic Naan Fp 1020Gm",  # Apna "Nan" = Naan
+    "ASHOKA TANDOORI NAN FP": "Ashoka Tandoori Naan 1275 Gm",  # Apna 1275g FP
+    "BANSI IQ GREEN PEAS": "Bansi Green Peas",  # Apna size-less, size lives in unit
+    "IDHYAM SESAME OIL": "Idhayam Gingelly Oil",  # Apna spelling; gingelly = sesame, same 5 L
+    "MAGGI HOT N SWEET SAUCE": "Maggi Hot & Sweet",  # Apna 1 kg $3.49 = NIB365 sauce
+    "PERSIAN CUCUMBERS": "Persian Pickle",  # Apna plural vs NIB pickling-cucumber label, both $/lb
+    "POTATOES": "Potato",  # Apna size-less; 5/10 lb bags fold to Potato, cheaper per-lb wins
+    "REAL JUICES": "Dabur Real Juice All Variety",  # Apna 1 L $2.49
+    "SHAN PICKLES": "Shan Pickles All Variety",  # Apna size-less, 1 kg jar
+    "SINQUA (SPONGE GOURD)": "Ridge Gourd (Sinqua)",
+    "TATA GOLD": "Tata Gold Tea",  # Apna size-less, 900g
+    "TURNIPS": "Turnip",
+    "VIDHYA PANIPURI": "Vidhya Pani Puri 260 Gm",  # Apna one-word spelling
+    "YELLOW PUMPKIN (KADU)": "Pumpkin (Yellow)",
 }
 
 def canonical_name(raw: str) -> str:
@@ -592,13 +613,22 @@ def slug(name: str) -> str:
     return s
 
 # ------------------------------------------------------------ category rules
+# Exact-name overrides for items no keyword can classify (e.g. coffee
+# blends whose flyer name omits the word "coffee").
+CATEGORY_OVERRIDES = {
+    "Bru Super Strong": "Pantry",
+    "Continental Special Smooth & Rich": "Pantry",
+}
+
 def categorize(name: str, raw_cat: str) -> str:
+    if name in CATEGORY_OVERRIDES:
+        return CATEGORY_OVERRIDES[name]
     n = name.lower()
     rc = (raw_cat or "").lower()
     if any(k in n for k in ["paneer", "butter", "ice cream", "kulfi", "yogurt", "dahi", "cheese", "milk", "paratha", "parantha", "samosa", "chaap", "tikki", "naan", "pakora", "grated coconut"]):
         return "Dairy & Frozen"
     # drinks are pantry even when listed under a frozen/sweets section
-    if any(k in n for k in ["drink", "frooti", "limca", "maaza", "boost", "horlicks", "bournvita"]):
+    if any(k in n for k in ["drink", "frooti", "limca", "maaza", "boost", "horlicks", "bournvita", "thums", "thumps"]):
         return "Pantry"
     # non-food items by name (cleaners, cookware, utensils, serveware) -> Household
     if any(k in n for k in ["bleach", "disinfectant", "cleaner", "dish liquid", "thermos", "mug set", "serving set", "serving plate", "cooker", "zara", "panja", "server", "multi surface"]):
@@ -610,6 +640,10 @@ def categorize(name: str, raw_cat: str) -> str:
         return "Pantry"
     if "frozen" in rc:
         return "Dairy & Frozen"
+    # "Khatta Meetha" namkeen contains "atta" as a substring — keep namkeen
+    # out of Rice, Flour & Grains (poha dishes stay there)
+    if "khatta meetha" in n and "poha" not in n:
+        return "Snacks & Sweets"
     if any(k in n for k in ["basmati", "atta", "besan", "bajri", "ragi", "maida", "rice", "poha", "mamra", "sago", "sabudana", "dalia", "sooji", "rava", "semolina", "vermicelli", "upma", "sona masoori"]):
         return "Rice, Flour & Grains"
     # nankhatai/kachori are snacks even when the name mentions ghee
@@ -619,11 +653,11 @@ def categorize(name: str, raw_cat: str) -> str:
         return "Oils & Ghee"
     if any(k in n for k in ["dal", "chana", "toor", "garbanzo", "chickpea", "peas", "peanut", "rajma"]):
         return "Dals, Beans & Lentils"
-    if any(k in n for k in ["boondi", "petha", "mixture", "sev", "puri", "gulab jamun", "snack", "bakarwadi", "rusk", "biscuit", "cookie", "cracker", "marie", "good day", "krack", "monaco", "pie"]) or ("makhana" in n and "pasta" not in n):
+    if any(k in n for k in ["boondi", "petha", "mixture", "sev", "puri", "gulab jamun", "snack", "bakarwadi", "rusk", "biscuit", "cookie", "cracker", "marie", "good day", "krack", "monaco", "pie", "bhujia", "bhel", "gathiya", "farsan", "bhuga", "papdi", "ras malai", "rasmalai", "rasgulla", "rasgolla", "chips", "namkeen", "chivda", "chakli", "murukku", "chegodi", "janthika"]) or ("makhana" in n and "pasta" not in n):
         return "Snacks & Sweets"
-    if any(k in n for k in ["tea", "coffee", "jam", "noodle", "pasta", "sauce", "mayonnaise", "maggi", "chings", "tamarind", "pickle", "ready to eat", "thums", "cola", "soda", "juice", "rooh afza", "sharbat", "pulp", "jaggery", "shakkar", "kolhauri", "heinz"]) or "shredded" in n or "desiccated" in n:
+    if any(k in n for k in ["tea", "coffee", "jam", "noodle", "pasta", "sauce", "mayonnaise", "maggi", "chings", "tamarind", "pickle", "ready to eat", "thums", "cola", "soda", "juice", "rooh afza", "sharbat", "pulp", "jaggery", "shakkar", "kolhauri", "heinz", "salt"]) or "shredded" in n or "desiccated" in n:
         return "Pantry"
-    if any(k in n for k in ["masala", "hing", "elaichi", "jeera", "cumin", "everest", "kitchen king", "pav bhaji", "saffron", "amchur"]):
+    if any(k in n for k in ["masala", "hing", "elaichi", "jeera", "cumin", "everest", "kitchen king", "pav bhaji", "saffron", "amchur", "asafoetida", "sukku"]):
         return "Spices & Masalas"
     if any(k in n for k in ["plate"]):
         return "Household"

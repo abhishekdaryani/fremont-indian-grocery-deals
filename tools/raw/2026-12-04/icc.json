@@ -1,0 +1,429 @@
+[
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Beet Root",
+    "price": 0.79,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Mini Watermelon",
+    "price": 2.49,
+    "unit": "ea"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": "3 for $1.00",
+    "name": "Cucumber",
+    "price": 1.0,
+    "unit": "ea"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Persian Cucumber",
+    "price": 1.29,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Daikon (Mooli)",
+    "price": 0.59,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "American Eggplant",
+    "price": 0.89,
+    "unit": "ea"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Indian Eggplant",
+    "price": 1.29,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Opo",
+    "price": 0.59,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Broccoli",
+    "price": 0.95,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Spinach Cello",
+    "price": 1.59,
+    "unit": "ea"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": "2 for $1.00",
+    "name": "Mint Fresh",
+    "price": 1.0,
+    "unit": "bunch"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Papaya Mexican",
+    "price": 0.89,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Fuji Apple",
+    "price": 0.89,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Pink Lady Apple",
+    "price": 0.79,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": null,
+    "name": "Banana",
+    "price": 0.69,
+    "unit": "lb"
+  },
+  {
+    "category": "The Farmer's Market",
+    "deal": "5 for $1.00",
+    "name": "Lemon",
+    "price": 1.0,
+    "unit": "ea"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Hathi Brand Mustard Oil",
+    "price": 15.99,
+    "unit": "5 L bottle"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Laxmi Mustard Oil",
+    "price": 18.99,
+    "unit": "5 L bottle"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Hathi Brand Peanut Oil",
+    "price": 9.49,
+    "unit": "2 L bottle"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Amul Pure Ghee",
+    "price": 11.99,
+    "unit": "1 L tin"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Saffola Safflower Oil",
+    "price": 18.99,
+    "unit": "1 gallon bottle"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Dabur 1884 Pure Cow Ghee",
+    "price": 8.99,
+    "unit": "16 oz jar"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Patanjali Cow Ghee",
+    "price": 11.99,
+    "unit": "1 L tin"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Laxmi Aged Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Parliament Low GI Basmati Rice",
+    "price": 13.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Royal Basmati Rice",
+    "price": 15.99,
+    "unit": "15 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Amma's Kitchen Sona Masoori Rice",
+    "price": 11.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Shastha Sona Masoori Rice",
+    "price": 12.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Golden Grain Premium Extra Long Basmati Rice",
+    "price": 10.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Golden Grain Classic Extra Long Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Golden Grain Sona Masoori Rice",
+    "price": 12.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Hathi Brand Extra Long Grain Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Shastha Idly Rice",
+    "price": 6.49,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Golden Grain Sharbati Atta",
+    "price": 14.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Laxmi Extra Long Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Hathi Brand Besan",
+    "price": 4.99,
+    "unit": "4 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Parle-G Chakki Atta",
+    "price": 12.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Laxmi Chakki Atta",
+    "price": 15.99,
+    "unit": "20 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Telugu Idli Rava",
+    "price": 4.49,
+    "unit": "4 lb bag"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Tata Tea Gold",
+    "price": 8.99,
+    "unit": "900g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Wagh Bakri",
+    "price": 7.99,
+    "unit": "1 kg pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Cothas Coffee Specialty Blend",
+    "price": 4.99,
+    "unit": "454g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Tata Premium Tea",
+    "price": 6.99,
+    "unit": "1 kg pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Red Label Tea",
+    "price": 7.99,
+    "unit": "1 kg pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ching's Hakka Noodles",
+    "price": 3.49,
+    "unit": "840g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Maggi Noodles",
+    "price": 2.99,
+    "unit": "560g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Top Ramen Noodles",
+    "price": 2.99,
+    "unit": "480g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "MTR Sambar Powder",
+    "price": 6.99,
+    "unit": "500g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ashoka Tandoori Naan Family Pack",
+    "price": 5.99,
+    "unit": "1275g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ashoka Garlic Naan Family Pack",
+    "price": 5.99,
+    "unit": "1020g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Deep Tandoori Naan",
+    "price": 7.99,
+    "unit": "1.2 kg pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ashoka Punjabi Samosa",
+    "price": 11.99,
+    "unit": "25 pc pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ashoka Plain Malaysian Paratha Family Pack",
+    "price": 7.99,
+    "unit": "25 pc pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Amul Butter Salted",
+    "price": 7.99,
+    "unit": "500g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Gopi Paneer",
+    "price": 5.99,
+    "unit": "14 oz pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Gopi Indian Style NonFat Yogurt",
+    "price": 3.99,
+    "unit": "2 lb tub"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": "2 for $6.00",
+    "name": "Kissan Jam (Mixed Fruit)",
+    "price": 3.49,
+    "unit": "500g jar"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Everest Ginger Garlic Paste",
+    "price": 1.99,
+    "unit": "300g jar"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Ahmed Mixed and Mango Pickle",
+    "price": 4.99,
+    "unit": "1 kg jar"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Tamicon Tamarind",
+    "price": 2.99,
+    "unit": "500g pack"
+  },
+  {
+    "category": "Weekend Sale",
+    "deal": null,
+    "name": "Hathi Brand Cumin Seeds",
+    "price": 7.99,
+    "unit": "2 lb bag"
+  }
+]
