@@ -14,8 +14,8 @@ separate regular_prices field from New India Bazar's order site (store2k.com,
 a public Shopify products.json feed). Matching is any-brand: a regular price
 from any brand of the same product counts. Regular prices are shown even when
 store2k lists the item out of stock, and they never compete for the Best
-badge (the app enforces that). Without --store2k, any regular_prices already
-in --prev are carried over unchanged.
+badge (the app enforces that). Without --store2k, regular_prices are dropped:
+stale regular prices are never shown.
 """
 import argparse, json, re, unicodedata
 from collections import defaultdict
@@ -1201,9 +1201,8 @@ def main():
             "units": units,
             "prices": prices,
         })
-        # carry over regular prices when this run has no fresh store2k file
-        if a.store2k is None and iid in prev_items and prev_items[iid].get("regular_prices"):
-            items[-1]["regular_prices"] = prev_items[iid]["regular_prices"]
+        # No fresh store2k file: regular_prices are dropped, never carried over.
+        # Stale regular prices are never shown.
 
     # category order for stable display
     cat_order = ["Produce", "Dairy & Frozen", "Rice, Flour & Grains", "Dals, Beans & Lentils",
