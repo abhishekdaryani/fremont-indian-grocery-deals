@@ -1,4 +1,65 @@
-import { DealItem, RegularPrice, StorePrice } from './types';
+import { DealItem, RegularPrice, SaleWindow, StoreSaleWindows, StorePrice } from './types';
+
+/** The viewer's current date as YYYY-MM-DD, from local time — never UTC,
+ *  so the stale marker flips on the viewer's own midnight, not UTC's. */
+export function localToday(): string {
+  const d = new Date();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${m}-${day}`;
+}
+
+/** Resolve the window that applies to one item: its category's override
+ *  when one exists for its store, else the store default. A plain
+ *  {start, end} entry (legacy shape) is the store's default. Returns
+ *  undefined when the store has no applicable window. */
+export function resolveSaleWindow(
+  windows: Record<string, StoreSaleWindows> | undefined,
+  store: string,
+  category?: string,
+): SaleWindow | undefined {
+  const sw = windows?.[store];
+  if (!sw) return undefined;
+  // Legacy plain window: {"start", "end"} is the store default.
+  if ('start' in sw && 'end' in sw) return sw as SaleWindow;
+  const rich = sw as { default?: SaleWindow; [c: string]: SaleWindow | undefined };
+  if (category && rich[category]) return rich[category];
+  return rich.default;
+}
+
+/** True when an item's sale window has ended for the viewer (today is past
+ *  the window's end date; the end date itself still counts as current).
+ *  An item with no applicable window is treated as current — the safe
+ *  default for older data without sale_windows. ISO dates compare
+ *  lexicographically, so no Date parsing (and no timezone shift) is needed. */
+export function isSaleStale(
+  windows: Record<string, StoreSaleWindows> | undefined,
+  store: string,
+  category?: string,
+  today: string = localToday(),
+): boolean {
+  const w = resolveSaleWindow(windows, store, category);
+  if (!w?.end) return false;
+  return today > w.end;
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** Short end-date label for the stale marker, e.g. "Dec 6" — the end date
+ *  of the window actually applied to this item (category override or store
+ *  default). Parsed by hand from the ISO date so no timezone shift can
+ *  move it a day. */
+export function saleEndLabel(
+  windows: Record<string, StoreSaleWindows> | undefined,
+  store: string,
+  category?: string,
+): string | null {
+  const w = resolveSaleWindow(windows, store, category);
+  if (!w?.end) return null;
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(w.end);
+  if (!m) return null;
+  return `${MONTHS[Number(m[2]) - 1]} ${Number(m[3])}`;
+}
 
 /** The one store with regular prices today (New India Bazar, via store2k.com). */
 export const REGULAR_STORE = 'New India Bazar';

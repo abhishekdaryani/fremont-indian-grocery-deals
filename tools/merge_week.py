@@ -16,12 +16,28 @@ from any brand of the same product counts. Regular prices are shown even when
 store2k lists the item out of stock, and they never compete for the Best
 badge (the app enforces that). Without --store2k, regular_prices are dropped:
 stale regular prices are never shown.
+
+Sale windows (optional): --sale-windows '{"New India Bazar": {"default": {"start": "2026-12-04", "end": "2026-12-17"}, "Produce": {"start": "2026-12-04", "end": "2026-12-07"}}, ...}'
+writes a top-level sale_windows object with each store's flyer date ranges
+(ISO dates): a default window plus per-category overrides, for flyers whose
+sections run different dates (e.g. New India Bazar produce vs grocery). A
+plain {"start", "end"} entry is accepted as the store default and normalized
+to {"default": ...}. The app marks an item's sale prices stale once the
+viewer's local date is past the end of its category's window (the override
+when one exists for its store, else the store default); a store with no
+window is treated as current (safe default for older data). Without
+--sale-windows, no sale_windows field is written.
 """
 import argparse, json, re, unicodedata
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 
 STORES = ["New India Bazar", "India Cash & Carry", "ApnaMandi"]
+
+# Catalog categories (also the display order). Per-category sale windows
+# are keyed by these names.
+CATEGORIES = ["Produce", "Dairy & Frozen", "Rice, Flour & Grains", "Dals, Beans & Lentils",
+              "Spices & Masalas", "Oils & Ghee", "Snacks & Sweets", "Pantry", "Household"]
 
 # ---------------------------------------------------------------- name rules
 # raw UPPER name -> canonical display name (covers cross-store aliases)
@@ -1113,8 +1129,59 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--store2k", default=None,
                     help="store2k raw JSON (tools/raw/<date>/store2k.json); "
-                         "recomputes regular_prices, else carries them over")
+                         "recomputes regular_prices, else drops them")
+    ap.add_argument("--sale-windows", default=None,
+                    help="JSON mapping store name -> {\"default\": {\"start\": "
+                         "\"YYYY-MM-DD\", \"end\": \"YYYY-MM-DD\"}, <category>: "
+                         "{...}} flyer date ranges; a plain {\"start\", \"end\"} "
+                         "entry is the store default; written as top-level "
+                         "sale_windows")
     a = ap.parse_args()
+
+    sale_windows = None
+    if a.sale_windows:
+        try:
+            parsed = json.loads(a.sale_windows)
+        except json.JSONDecodeError as e:
+            raise SystemExit(f"--sale-windows is not valid JSON: {e}")
+        if not isinstance(parsed, dict):
+            raise SystemExit("--sale-windows must be a JSON object keyed by store name")
+
+        def window_or_exit(value, where):
+            if not isinstance(value, dict):
+                raise SystemExit(f"--sale-windows {where} must be "
+                                 '{"start": "YYYY-MM-DD", "end": "YYYY-MM-DD"}')
+            try:
+                datetime.strptime(value["start"], "%Y-%m-%d")
+                datetime.strptime(value["end"], "%Y-%m-%d")
+            except (KeyError, TypeError, ValueError):
+                raise SystemExit(f"--sale-windows {where} needs start/end as YYYY-MM-DD dates")
+            return {"start": value["start"], "end": value["end"]}
+
+        sale_windows = {}
+        for store, entry in parsed.items():
+            if store not in STORES:
+                print(f"warning: --sale-windows entry for unknown store {store!r} ignored")
+                continue
+            if not isinstance(entry, dict):
+                raise SystemExit(f"--sale-windows for {store!r} must be a window or a "
+                                 '{"default": ..., <category>: ...} object')
+            # Legacy plain window {"start", "end"} = the store default.
+            if "start" in entry or "end" in entry:
+                sale_windows[store] = {"default": window_or_exit(entry, f"for {store!r}")}
+                continue
+            # Rich shape: {"default": {...}, "<category>": {...}, ...}
+            rich = {}
+            for key, value in entry.items():
+                if key == "default":
+                    rich["default"] = window_or_exit(value, f"for {store!r} default")
+                elif key in CATEGORIES:
+                    rich[key] = window_or_exit(value, f"for {store!r} category {key!r}")
+                else:
+                    print(f"warning: --sale-windows category {key!r} for {store!r} "
+                          "is not a catalog category, ignored")
+            if rich:
+                sale_windows[store] = rich
 
     prev_items: dict[str, dict] = {}
     if a.prev:
@@ -1205,8 +1272,7 @@ def main():
         # Stale regular prices are never shown.
 
     # category order for stable display
-    cat_order = ["Produce", "Dairy & Frozen", "Rice, Flour & Grains", "Dals, Beans & Lentils",
-                 "Spices & Masalas", "Oils & Ghee", "Snacks & Sweets", "Pantry", "Household"]
+    cat_order = CATEGORIES
     items.sort(key=lambda i: (cat_order.index(i["category"]) if i["category"] in cat_order else 99, i["name"]))
 
     from zoneinfo import ZoneInfo
@@ -1221,6 +1287,8 @@ def main():
         "stores": STORES,
         "items": items,
     }
+    if sale_windows is not None:
+        out["sale_windows"] = sale_windows
     with open(a.out, "w") as f:
         json.dump(out, f)
     n_priced = sum(1 for i in items if any(v for v in i["prices"].values()))

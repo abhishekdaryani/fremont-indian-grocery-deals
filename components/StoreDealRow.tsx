@@ -1,12 +1,16 @@
 import React from 'react';
 import { Minus, Plus, BadgeCheck } from 'lucide-react';
-import { DealItem, CartItem } from '../types';
-import { isBestPrice, fmt, equivLabel, regularPrice } from '../priceUtils';
+import { DealItem, CartItem, StoreSaleWindows } from '../types';
+import { isBestPrice, isSaleStale, saleEndLabel, fmt, equivLabel, regularPrice } from '../priceUtils';
 
 interface StoreDealRowProps {
   item: DealItem;
   store: string;
   stores: string[];
+  /** Per-store flyer date ranges (with per-category overrides); a store
+   *  whose window for this item's category has ended shows its sale
+   *  prices greyed with a "Sale ended …" label. */
+  saleWindows?: Record<string, StoreSaleWindows>;
   cartItem?: CartItem;
   onUpdate: (id: string, updates: Partial<CartItem> & { item: DealItem }) => void;
 }
@@ -20,7 +24,7 @@ interface StoreDealRowProps {
  * it never wins the Best badge. One row per deduped product; rows are
  * grouped by category in App.
  */
-const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartItem, onUpdate }) => {
+const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, saleWindows, cartItem, onUpdate }) => {
   const quantity = cartItem?.qty || 0;
   const sp = item.prices[store];
   // No sale price: fall back to the regular shelf price (New India Bazar
@@ -29,6 +33,11 @@ const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartIt
   const shown = sp ?? rp;
   if (!shown) return null;
   const best = !!sp && isBestPrice(item, stores, store);
+  // Stale sale prices stay visible but greyed, with an end-date label.
+  // Regular prices are unaffected (they only exist when freshly fetched).
+  // The window is per-category: an item uses its category's override when
+  // one exists for the store, else the store default.
+  const stale = !!sp && isSaleStale(saleWindows, store, item.category);
   const equiv = equivLabel(shown);
 
   const handleIncrement = (e: React.MouseEvent) => {
@@ -80,10 +89,13 @@ const StoreDealRow: React.FC<StoreDealRowProps> = ({ item, store, stores, cartIt
       </div>
 
       <div className="text-right shrink-0">
-        <div className={`text-sm font-bold whitespace-nowrap ${rp ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
+        <div className={`text-sm font-bold whitespace-nowrap ${rp || stale ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
           {rp && <span className="font-medium text-gray-400">Regular </span>}
           ${fmt(shown.price)}<span className="font-medium text-gray-400">/{shown.unit}</span>
         </div>
+        {stale && (
+          <span className="block text-[11px] text-gray-400 font-medium">Sale ended {saleEndLabel(saleWindows, store, item.category)}</span>
+        )}
       </div>
 
       {quantity === 0 ? (

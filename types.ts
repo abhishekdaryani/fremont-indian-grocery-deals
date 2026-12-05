@@ -43,10 +43,34 @@ export interface DealItem {
   regular_prices?: Record<string, RegularPrice>;
 }
 
+/** One store's flyer date range (ISO dates). A store's sale prices are
+ *  stale once the viewer's local date is past `end`. */
+export interface SaleWindow {
+  start: string;
+  end: string;
+}
+
+/** One store's sale windows: either a plain window (legacy shape, written
+ *  by earlier merges — it is the store's default for every category), or
+ *  a default window plus per-category overrides, keyed by catalog category
+ *  name. An item uses its category's override when one exists for its
+ *  store, else the store default; no window at all means current. */
+export type StoreSaleWindows = SaleWindow | {
+  /** Default window for categories without their own override. */
+  default?: SaleWindow;
+  /** Per-category overrides, e.g. "Produce". */
+  [category: string]: SaleWindow | undefined;
+};
+
 export interface WeekData {
   updated_at: string;
   sale_label: string;
   stores: string[];
+  /** Per-store flyer date ranges by store name. A store entry is either a
+   *  plain window (its default for every category) or a default window
+   *  plus per-category overrides. Absent for older data, and a store with
+   *  no window is treated as current (no stale marker). */
+  sale_windows?: Record<string, StoreSaleWindows>;
   items: DealItem[];
 }
 

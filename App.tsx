@@ -256,6 +256,7 @@ const App: React.FC = () => {
                     item={item}
                     store={selectedStore}
                     stores={stores}
+                    saleWindows={data.sale_windows}
                     cartItem={cart[item.id]}
                     onUpdate={updateCart}
                   />
@@ -272,6 +273,7 @@ const App: React.FC = () => {
               item={item}
               stores={stores}
               store={selectedStore === ALL_STORES ? undefined : selectedStore}
+              saleWindows={data.sale_windows}
               cartItem={cart[item.id]}
               onUpdate={updateCart}
             />

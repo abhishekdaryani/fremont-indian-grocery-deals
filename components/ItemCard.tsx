@@ -1,18 +1,22 @@
 import React from 'react';
 import { Minus, Plus, MessageSquareWarning, BadgeCheck } from 'lucide-react';
-import { DealItem, CartItem } from '../types';
-import { isBestPrice, fmt, equivLabel, regularPrice } from '../priceUtils';
+import { DealItem, CartItem, StoreSaleWindows } from '../types';
+import { isBestPrice, isSaleStale, saleEndLabel, fmt, equivLabel, regularPrice } from '../priceUtils';
 
 interface ItemCardProps {
   item: DealItem;
   stores: string[];
   /** When set, show only this store's deal instead of the side-by-side comparison. */
   store?: string;
+  /** Per-store flyer date ranges (with per-category overrides); a store
+   *  whose window for this item's category has ended shows its sale
+   *  prices greyed with a "Sale ended …" label. */
+  saleWindows?: Record<string, StoreSaleWindows>;
   cartItem?: CartItem;
   onUpdate: (id: string, updates: Partial<CartItem> & { item: DealItem }) => void;
 }
 
-const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUpdate }) => {
+const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, saleWindows, cartItem, onUpdate }) => {
   const quantity = cartItem?.qty || 0;
   const isSelected = quantity > 0;
 
@@ -91,6 +95,11 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
           const shown = sp ?? rp;
           if (!shown) return null;
           const best = !!sp && isBestPrice(item, stores, store);
+          // Stale sale prices stay visible but greyed, with an end-date label.
+          // Regular prices are unaffected (they only exist when freshly fetched).
+          // The window is per-category: an item uses its category's override
+          // when one exists for the store, else the store default.
+          const stale = !!sp && isSaleStale(saleWindows, store, item.category);
           const equiv = equivLabel(shown);
           return (
             <div className="mb-3 rounded-lg bg-gray-50 border border-gray-100 px-3 py-2.5">
@@ -99,7 +108,7 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
                   <span className="text-xs text-gray-500 font-medium">
                     {store}{rp && <span className="text-gray-400"> · Regular price</span>}
                   </span>
-                  <div className={`text-lg font-bold leading-tight ${rp ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
+                  <div className={`text-lg font-bold leading-tight ${rp || stale ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-800'}`}>
                     {rp && <span className="text-sm font-medium text-gray-400 mr-1">Regular</span>}
                     ${fmt(shown.price)}<span className="font-medium text-gray-400 text-sm">/{shown.unit}</span>
                   </div>
@@ -108,6 +117,9 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
                   )}
                   {sp?.deal && (
                     <span className="block text-[11px] text-amber-600 font-semibold">{sp.deal}</span>
+                  )}
+                  {stale && (
+                    <span className="block text-[11px] text-gray-400 font-medium">Sale ended {saleEndLabel(saleWindows, store, item.category)}</span>
                   )}
                 </div>
                 {best && (
@@ -128,13 +140,15 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
           const sp = item.prices[storeName];
           const rp = !sp ? regularPrice(item, storeName) : null;
           const best = !!sp && isBestPrice(item, stores, storeName);
+          // Stale sale prices stay visible but greyed, with an end-date label.
+          const stale = !!sp && isSaleStale(saleWindows, storeName, item.category);
           const equiv = sp ? equivLabel(sp) : rp ? equivLabel(rp) : null;
           return (
             <div key={storeName} className="flex items-center justify-between px-2.5 py-1.5 gap-2">
               <span className="text-xs text-gray-500 font-medium truncate">{storeName}</span>
               {sp ? (
                 <span className="text-right whitespace-nowrap">
-                  <span className={`text-sm font-bold ${best ? 'text-emerald-700' : 'text-gray-700'}`}>
+                  <span className={`text-sm font-bold ${stale ? 'text-gray-400' : best ? 'text-emerald-700' : 'text-gray-700'}`}>
                     ${fmt(sp.price)}<span className="font-medium text-gray-400">/{sp.unit}</span>
                   </span>
                   {equiv && (
@@ -142,6 +156,9 @@ const ItemCard: React.FC<ItemCardProps> = ({ item, stores, store, cartItem, onUp
                   )}
                   {sp.deal && (
                     <span className="block text-[11px] text-amber-600 font-semibold">{sp.deal}</span>
+                  )}
+                  {stale && (
+                    <span className="block text-[11px] text-gray-400 font-medium">Sale ended {saleEndLabel(saleWindows, storeName, item.category)}</span>
                   )}
                   {best && (
                     <span className="mt-0.5 inline-flex items-center gap-0.5 text-[10px] font-bold uppercase tracking-wide bg-emerald-100 text-emerald-700 rounded-full px-1.5 py-0.5">
