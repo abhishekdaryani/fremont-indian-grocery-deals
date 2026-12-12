@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Beet Root",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Thai Chilli",
+    "price": 1.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cucumber",
+    "price": 1.0,
+    "unit": "ea",
+    "deal": "3 for $1.00",
+    "category": "Produce"
+  },
+  {
+    "name": "Persian Cucumber",
+    "price": 1.29,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Daikon (Mooli)",
+    "price": 0.59,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "American Eggplant",
+    "price": 0.99,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Indian Eggplant",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "White Potato",
+    "price": 0.59,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Broccoli",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Pink Lady Apple",
+    "price": 1.29,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Pineapple",
+    "price": 2.49,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Small Fuji Apple",
+    "price": 0.89,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Red Onion",
+    "price": 10.99,
+    "unit": "25 lb bag",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cabbage",
+    "price": 0.59,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Green Onion",
+    "price": 1.0,
+    "unit": "bunch",
+    "deal": "2 for $1.00",
+    "category": "Produce"
+  },
+  {
+    "name": "Zucchini",
+    "price": 0.69,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cilantro",
+    "price": 1.0,
+    "unit": "bunch",
+    "deal": "3 for $1.00",
+    "category": "Produce"
+  },
+  {
+    "name": "Tangerine",
+    "price": 1.29,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Orange",
+    "price": 0.79,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Papaya Mexican",
+    "price": 0.84,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Banana",
+    "price": 0.69,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Hathi Brand Mustard Oil",
+    "price": 15.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Laxmi Mustard Oil",
+    "price": 18.99,
+    "unit": "5 L bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Hathi Brand Peanut Oil",
+    "price": 9.49,
+    "unit": "2 L bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Saffola Safflower Oil",
+    "price": 18.99,
+    "unit": "1 gallon bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Dabur 1884 Pure Cow Ghee",
+    "price": 8.99,
+    "unit": "16 oz jar",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Laxmi Aged Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Ashoka Plain Malaysian Paratha Family Pack",
+    "price": 7.99,
+    "unit": "25 pc pack",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Ashoka Punjabi Samosa",
+    "price": 11.99,
+    "unit": "25 pc pack",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Kissan Jam (Mixed Fruit)",
+    "price": 3.49,
+    "unit": "500g jar",
+    "deal": "2 for $6.00",
+    "category": "Pantry"
+  },
+  {
+    "name": "Royal Basmati Rice",
+    "price": 15.99,
+    "unit": "15 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Amma's Kitchen Sona Masoori Rice",
+    "price": 11.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Shastha Sona Masoori Rice",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Golden Grain Premium Extra Long Basmati Rice",
+    "price": 10.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Golden Grain Classic Extra Long Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Golden Grain Sona Masoori Rice",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Hathi Brand Extra Long Grain Basmati Rice",
+    "price": 9.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Shastha Idly Rice",
+    "price": 6.49,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Rice"
+  },
+  {
+    "name": "Golden Grain Sharbati Atta",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Sujata Gold Atta",
+    "price": 10.99,
+    "unit": "10 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Hathi Brand Chakki Atta",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Laxmi Chakki Atta",
+    "price": 15.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Sun Brand Chana Besan",
+    "price": 5.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Cothas Coffee Specialty Blend",
+    "price": 4.99,
+    "unit": "454g pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Tata Premium Tea",
+    "price": 6.99,
+    "unit": "1 kg pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Red Label Tea",
+    "price": 7.99,
+    "unit": "1 kg pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "MTR Sambar Powder",
+    "price": 6.99,
+    "unit": "500g pack",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Hathi Brand Cumin Seeds",
+    "price": 7.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Ginger Garlic Paste",
+    "price": 1.99,
+    "unit": "300g jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Maggi Noodles",
+    "price": 2.99,
+    "unit": "560g pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Ahmed Mixed and Mango Pickle",
+    "price": 4.99,
+    "unit": "1 kg jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Tamicon Tamarind",
+    "price": 2.99,
+    "unit": "500g pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Ashoka Tandoori Naan Family Pack",
+    "price": 5.99,
+    "unit": "1275g pack",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Top Ramen Noodles",
+    "price": 2.99,
+    "unit": "480g pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Ching's Hakka Noodles",
+    "price": 3.49,
+    "unit": "840g pack",
+    "deal": null,
+    "category": "Pantry"
+  }
+]

@@ -1,0 +1,821 @@
+[
+ {
+  "name": "Yellow Bananas",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Navel Oranges",
+  "price": 0.79,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Mexican Papaya",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Burro Bananas",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Brown Coconut",
+  "price": 1.29,
+  "unit": "ea",
+  "deal": "2 for $1.29",
+  "category": "Produce"
+ },
+ {
+  "name": "Blueberries",
+  "price": 1.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Pineapple",
+  "price": 1.79,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Young Coconut",
+  "price": 1.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Cherries",
+  "price": 2.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Broccoli",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Green Cabbage",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Opo Long",
+  "price": 0.59,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "English Cucumber",
+  "price": 0.79,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Zucchini",
+  "price": 0.89,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Persian Cucumbers",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Pickle Cucumber",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Turnips",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Beet",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Indian Eggplant",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "American Eggplant",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Chinese Eggplant",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Graffiti Eggplant",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Cilantro",
+  "price": 0.99,
+  "unit": "bunch",
+  "deal": "3 for $0.99",
+  "category": "Produce"
+ },
+ {
+  "name": "Sinqua (Sponge Gourd)",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Spinach",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Green Onions",
+  "price": 0.99,
+  "unit": "bunch",
+  "deal": "2 for $0.99",
+  "category": "Produce"
+ },
+ {
+  "name": "Chayote",
+  "price": 0.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Lettuce Wrap",
+  "price": 0.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Cauliflower",
+  "price": 1.29,
+  "unit": "ea",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Long Green Beans",
+  "price": 1.29,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Italian Eggplant",
+  "price": 1.49,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Organic Ginger",
+  "price": 1.49,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Yellow Turmeric",
+  "price": 1.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Indian Carrots",
+  "price": 1.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Romano Beans",
+  "price": 2.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Red Onions",
+  "price": 12.99,
+  "unit": "25 lb bag",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Tindora",
+  "price": 2.99,
+  "unit": "lb",
+  "deal": null,
+  "category": "Produce"
+ },
+ {
+  "name": "Maska Bun",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Bun Butter Jam",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Cream Jam Bun",
+  "price": 3.49,
+  "unit": "ea",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Any Bun with Chai",
+  "price": 3.99,
+  "unit": "ea",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Sujata Chakki Atta",
+  "price": 13.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Sujata Chakki Atta",
+  "price": 7.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Shrinath Chakki Atta",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Sujata Atta Multigrain",
+  "price": 11.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Frooti Mango",
+  "price": 7.99,
+  "unit": "200ml",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Shrinath Idli Rice",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Shrinath Sona Masoori Rice",
+  "price": 9.99,
+  "unit": "20 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Pran Plain Paratha",
+  "price": 6.99,
+  "unit": "2.4kg pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Kashmira Hajoori Jeera Drink",
+  "price": 16.99,
+  "unit": "pack of 24",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Ashoka Jumbo Punjabi Samosa",
+  "price": 12.99,
+  "unit": "25 pcs pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Aaha Aloo Samosa",
+  "price": 9.99,
+  "unit": "1.8kg pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Tata Gold",
+  "price": 8.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Atul Nankhatai Desi Ghee",
+  "price": 4.99,
+  "unit": "400g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Crispy Cake Rusk",
+  "price": 4.99,
+  "unit": "550g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Cothas Speciality Blend Coffee",
+  "price": 2.99,
+  "unit": "184g pack",
+  "deal": "2 for $4.99",
+  "category": "Pantry"
+ },
+ {
+  "name": "Parle Elaichi Rusk",
+  "price": 6.49,
+  "unit": "1092g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Maggi Masala Noodles",
+  "price": 2.99,
+  "unit": "560g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Chaokoh Coconut Milk",
+  "price": 1.99,
+  "unit": "400ml",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Red Label Natural Care Tea",
+  "price": 6.99,
+  "unit": "1kg pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Deep Raw Peanut Small",
+  "price": 5.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "SW Sooji",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Idhyam Sesame Oil",
+  "price": 31.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Deep South Indian Idli Rava",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Deep South Indian Rice Flour",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Prabhu Ji Snacks",
+  "price": 4.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Shrinath Moong Whole, Moong Dal, Toor Dal",
+  "price": 3.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Dals, Beans & Lentils"
+ },
+ {
+  "name": "Hathi Brand Kala Chana, Masoor Dal, Kabuli Chana",
+  "price": 2.99,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Dals, Beans & Lentils"
+ },
+ {
+  "name": "Thums Up",
+  "price": 15.99,
+  "unit": "pack of 24",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Telugu Poha Thick",
+  "price": 1.49,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Brooke Bond Red Label Tea",
+  "price": 8.99,
+  "unit": "900g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Telugu Grated Coconut",
+  "price": 2.99,
+  "unit": "312g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Bavan Mango Pulp",
+  "price": 2.49,
+  "unit": "850g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Verka Sarson Saag",
+  "price": 3.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Verka Soya Chaap",
+  "price": 3.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Shan Pickles",
+  "price": 3.99,
+  "unit": "1kg jar",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Bavan Jeera/Cumin Seed",
+  "price": 2.99,
+  "unit": "400g pack",
+  "deal": null,
+  "category": "Spices & Masalas"
+ },
+ {
+  "name": "Maaza Guava Juice",
+  "price": 2.49,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Haldiram's Paneer",
+  "price": 3.99,
+  "unit": "360g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Haldiram's Paneer",
+  "price": 11.99,
+  "unit": "800g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Spicy World Sabudana",
+  "price": 2.99,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Omni Sunflower Oil",
+  "price": 13.99,
+  "unit": "5 L bottle",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Patanjali Ghee",
+  "price": 11.99,
+  "unit": "32 oz jar",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Spicy World Sabudana",
+  "price": 5.49,
+  "unit": "4 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Tasty Fresh Paneer Block",
+  "price": 5.99,
+  "unit": "400g pack",
+  "deal": "Buy 1 Get 1",
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Ashoka Ginger Garlic Paste",
+  "price": 3.99,
+  "unit": "700g jar",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Ashoka Tandoori Garlic Nan FP",
+  "price": 6.99,
+  "unit": "1020g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Ashoka Tandoori Nan FP",
+  "price": 6.99,
+  "unit": "1275g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Ashoka Asli Parantha",
+  "price": 6.99,
+  "unit": "1200g pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Parle G Original",
+  "price": 2.49,
+  "unit": "799g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Preema's Juices",
+  "price": 3.49,
+  "unit": "2 L bottle",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Kohinoor Gold Basmati",
+  "price": 12.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Meharban Medjool Dates",
+  "price": 9.99,
+  "unit": "2 lb pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Deer Seedless Tamarind",
+  "price": 1.29,
+  "unit": "200g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Kohinoor Platinum Rice",
+  "price": 12.99,
+  "unit": "10 lb bag",
+  "deal": null,
+  "category": "Rice, Flour & Grains"
+ },
+ {
+  "name": "Haldiram's Gulab Jamun",
+  "price": 5.79,
+  "unit": "1kg pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Ashoka Paneer Pakoda",
+  "price": 24.99,
+  "unit": "1.4kg pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "Tetley Black Tea",
+  "price": 4.79,
+  "unit": "240g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Thums Up Glass Bottle",
+  "price": 2.29,
+  "unit": "300ml bottle",
+  "deal": "2 for $2.99",
+  "category": "Pantry"
+ },
+ {
+  "name": "MTR Badam Drink Mix",
+  "price": 9.49,
+  "unit": "500g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Sabah Organic Extra virgin Olive Oil",
+  "price": 9.99,
+  "unit": "1 L bottle",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Sabah Extra virgin Olive Oil",
+  "price": 8.99,
+  "unit": "184g bottle",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Sabah Avocado Oil",
+  "price": 17.99,
+  "unit": "2 L bottle",
+  "deal": null,
+  "category": "Oils & Ghee"
+ },
+ {
+  "name": "Continental Special Smooth & Rich",
+  "price": 9.49,
+  "unit": "200g jar",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "5aab Cane Sugar Brown",
+  "price": 3.49,
+  "unit": "2 lb bag",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Crispy Tea Rusk Green Colour",
+  "price": 2.29,
+  "unit": "200g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Britannia 50 50 Maska Chaska",
+  "price": 0.99,
+  "unit": "62g pack",
+  "deal": "2 for $1.79",
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Red Label Strong",
+  "price": 6.49,
+  "unit": "100 bags",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Bru Super Strong",
+  "price": 13.49,
+  "unit": "500g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Manna Health Mix Nut & Grain Mix",
+  "price": 3.49,
+  "unit": "250g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Hunts Pasta Sauce Traditional",
+  "price": 3.19,
+  "unit": "680g pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Daisy Sour Cream",
+  "price": 3.29,
+  "unit": "14 oz pack",
+  "deal": null,
+  "category": "Dairy & Frozen"
+ },
+ {
+  "name": "K Jackfruit in Syrup",
+  "price": 2.99,
+  "unit": "8.1 oz pack",
+  "deal": null,
+  "category": "Pantry"
+ },
+ {
+  "name": "Shreeji Chorawadi",
+  "price": 1.99,
+  "unit": "200g pack",
+  "deal": null,
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Cadbury Dairy Milk Fruit & Nut or Wholenut",
+  "price": 1.79,
+  "unit": "45g & 49g pack",
+  "deal": "2 for $2.29",
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Cadbury Flake",
+  "price": 1.49,
+  "unit": "32g pack",
+  "deal": "2 for $2.00",
+  "category": "Snacks & Sweets"
+ },
+ {
+  "name": "Parle G Gluco Cookies",
+  "price": 0.99,
+  "unit": "56.4g pack",
+  "deal": "5 for $0.99",
+  "category": "Snacks & Sweets"
+ }
+]
