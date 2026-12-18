@@ -1,0 +1,527 @@
+[
+  {
+    "name": "Red Grapes",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Green Grapes",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Yellow Banana",
+    "price": 0.49,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Pomegranate",
+    "price": 1.49,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Avocado",
+    "price": 2.99,
+    "unit": "bag",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Tindora",
+    "price": 1.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Green Bell Pepper",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Long Beans",
+    "price": 1.49,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Zucchini",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Red Onion Medium",
+    "price": 11.99,
+    "unit": "25 lb bag",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Opo",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Indian Bitter Melon",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Sinqua",
+    "price": 0.79,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Persian Pickle",
+    "price": 0.99,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Daikon with Leaves",
+    "price": 0.59,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cauliflower",
+    "price": 1.49,
+    "unit": "ea",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Spinach",
+    "price": 0.99,
+    "unit": "bunch",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cabbage",
+    "price": 0.49,
+    "unit": "lb",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Tangerines",
+    "price": 2.99,
+    "unit": "3 lb bag",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Cilantro",
+    "price": 0.25,
+    "unit": "bunch",
+    "deal": null,
+    "category": "Produce"
+  },
+  {
+    "name": "Veer Prasad Atta",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Gold Atta",
+    "price": 14.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Ame Gujarati Sharbati Atta",
+    "price": 12.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Punjabi Besan",
+    "price": 11.99,
+    "unit": "20 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Punjabi Besan",
+    "price": 20.99,
+    "unit": "40 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Heera Organic Chana Dal",
+    "price": 5.99,
+    "unit": "4 lb bag",
+    "deal": null,
+    "category": "Dals, Beans & Lentils"
+  },
+  {
+    "name": "Veer Chilli Powder",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Veer Turmeric Powder",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Veer Coriander Cumin Powder",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Veer Cumin Powder",
+    "price": 0.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Kitchen King Masala",
+    "price": 1.49,
+    "unit": "100g box",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Chhole Masala",
+    "price": 1.49,
+    "unit": "100g box",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Pani Puri Masala",
+    "price": 1.49,
+    "unit": "100g box",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Sambhar Masala",
+    "price": 1.49,
+    "unit": "100g box",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Everest Kadai Mirch Masala",
+    "price": 1.49,
+    "unit": "100g box",
+    "deal": null,
+    "category": "Spices & Masalas"
+  },
+  {
+    "name": "Mazola Corn Oil",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Mazola Canola Oil",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Mazola Vegetable Oil",
+    "price": 4.99,
+    "unit": "40 oz bottle",
+    "deal": null,
+    "category": "Oils & Ghee"
+  },
+  {
+    "name": "Kalyan Bhel Bhandang",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Kalyan Banana Chips Black Pepper",
+    "price": 1.99,
+    "unit": "200g pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Kalyan Bhel Gathiya",
+    "price": 2.49,
+    "unit": "250g pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Kalyan Misal Tari with Farsan",
+    "price": 3.29,
+    "unit": "450g pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Salted Boondi",
+    "price": 4.99,
+    "unit": "2 lb pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Masala Boondi",
+    "price": 4.99,
+    "unit": "2 lb pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Plain Bhujia",
+    "price": 4.99,
+    "unit": "2 lb pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Khatta Meetha",
+    "price": 4.99,
+    "unit": "2 lb pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Aloo Bhujia",
+    "price": 4.99,
+    "unit": "2 lb pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Sikandar Peanuts with Husk",
+    "price": 2.99,
+    "unit": "400g pack",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Karachi's Osmania Cookies",
+    "price": 2.99,
+    "unit": "400g box",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Karachi's Fruit Cookies",
+    "price": 2.99,
+    "unit": "400g box",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "NIB Garlic Bhakarwadi",
+    "price": 3.99,
+    "unit": "tray",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "NIB Chilli Flex Puri",
+    "price": 3.99,
+    "unit": "tray",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "NIB Black Pepper Mathi",
+    "price": 3.99,
+    "unit": "tray",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Premium Leaf Tea",
+    "price": 2.99,
+    "unit": "1 lb pack",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Continental Speciale Instant Coffee",
+    "price": 5.99,
+    "unit": "100g jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Continental Xtra Instant Coffee",
+    "price": 4.99,
+    "unit": "100g jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Bajri Whole Pearl Millet",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Pearled Little Millet",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Pearled Barnyard Millet",
+    "price": 3.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Flour & Grains"
+  },
+  {
+    "name": "Veer Punjabi Mango Pickle",
+    "price": 4.99,
+    "unit": "1.2 kg jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Punjabi Lime Pickle",
+    "price": 4.99,
+    "unit": "1.2 kg jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Punjabi Mixed Pickle",
+    "price": 4.99,
+    "unit": "1.2 kg jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Desi Jaggery",
+    "price": 2.99,
+    "unit": "4.4 lb tub",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Desi Jaggery",
+    "price": 6.99,
+    "unit": "11 lb tub",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Haldiram's Soan Papdi",
+    "price": 5.99,
+    "unit": "500g box",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Haldiram's Gulab Jamun",
+    "price": 5.99,
+    "unit": "1 kg tin",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Rich Mayonnaise Eggless",
+    "price": 3.99,
+    "unit": "400 ml jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Pizza Pasta Sauce Eggless",
+    "price": 3.99,
+    "unit": "400 ml jar",
+    "deal": null,
+    "category": "Pantry"
+  },
+  {
+    "name": "Veer Garbanzo Beans",
+    "price": 4.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Dals, Beans & Lentils"
+  },
+  {
+    "name": "Veer Sambhar Mix",
+    "price": 5.99,
+    "unit": "2 lb bag",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "AmmaNanna Grated Coconut",
+    "price": 3.99,
+    "unit": "1 lb pack",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Veer Paneer Pakora",
+    "price": 4.99,
+    "unit": "340g box",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Aha Punjabi Aloo Samosa",
+    "price": 8.99,
+    "unit": "25 pcs box",
+    "deal": null,
+    "category": "Dairy & Frozen"
+  },
+  {
+    "name": "Veer Ras Malai",
+    "price": 7.99,
+    "unit": "800g box",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  },
+  {
+    "name": "Veer Gulab Jamun",
+    "price": 5.99,
+    "unit": "800g box",
+    "deal": null,
+    "category": "Snacks & Sweets"
+  }
+]

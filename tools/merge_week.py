@@ -612,6 +612,18 @@ ALIASES = {
     "TURNIPS": "Turnip",
     "VIDHYA PANIPURI": "Vidhya Pani Puri 260 Gm",  # Apna one-word spelling
     "YELLOW PUMPKIN (KADU)": "Pumpkin (Yellow)",
+    # --- added 2026-12-18: size-less / word-order / spelling variants
+    "ASHOKA MALABARI PARATHA": "Ashoka Malabari Paratha Fp 1080Gm",  # Apna 1080g, same FP
+    "ASHOKA TANDOORI GARLIC NAAN": "Ashoka Tandoori Garlic Naan Fp 1020Gm",  # Apna 1020g, same FP
+    "RED ONION MEDIUM": "Red Onion 25 Lb Bag",  # NIB 25 lb bag
+    "INDIA CARROT": "Carrot (Indian)",
+    "JALAPENO CHILLI": "Chilli Jalapeño",
+    "LONG OPO": "Opo Long",
+    "BLUEBERRY": "Blueberries",
+    "5AAB BROWN CANE SUGAR": "5Aab Cane Sugar Brown",  # word order
+    "HATHI MOONG WHOLE": "Hathi Brand Moong Whole (Small) 4Lb",  # Apna 4 lb
+    "PARLE-G ORIGINAL BISCUITS": "Parle-G",  # Apna 56.4g small pack, 6 for 99¢
+    "KITCHEN XPRESS SHREDDED COCONUT": "Kitchen Xpress Grated/Shredded Coconut",
 }
 
 def canonical_name(raw: str) -> str:
@@ -634,6 +646,37 @@ def slug(name: str) -> str:
 CATEGORY_OVERRIDES = {
     "Bru Super Strong": "Pantry",
     "Continental Special Smooth & Rich": "Pantry",
+    # --- added 2026-12-18: keyword rules misfire on these names
+    "Cadbury Dairy Milk": "Snacks & Sweets",  # "milk" keyword
+    "Cadbury Dairy Milk Fruit & Nut": "Snacks & Sweets",
+    "Cadbury Dairy Milk Whole Nut": "Snacks & Sweets",
+    "Milky Mist Cow Ghee": "Oils & Ghee",  # "milk" hits before "ghee"
+    "Haldiram's Milk Cake": "Snacks & Sweets",
+    "Haldiram's Dodha Burfee": "Snacks & Sweets",
+    "Haldiram's Mathura Peda": "Snacks & Sweets",
+    "Haldiram's Motichoor Laddoo": "Snacks & Sweets",
+    "G Pulla Reddy Karam Powder Or Podi": "Spices & Masalas",
+    "G Pulla Reddy Sweet": "Snacks & Sweets",
+    "Hathi Urad Whole": "Dals, Beans & Lentils",  # no urad/moong keyword
+    "Nib Garlic Bhakarwadi": "Snacks & Sweets",  # rule has "bakarwadi" (no h)
+    "Nib Black Pepper Mathi": "Snacks & Sweets",
+    "Knorr Chatt Patta Noodles": "Pantry",  # "atta" substring in "Chatt Patta"
+    "Pachranga Soya Chaap In Brine": "Pantry",  # tinned, not frozen
+    "Roasted Peanut": "Snacks & Sweets",
+    "Parle-G": "Snacks & Sweets",  # no keyword; was sitting in Produce
+    "5Aab Cane Sugar Brown": "Pantry",
+    "Haldiram's Gajar Halwa": "Snacks & Sweets",
+    "Hathi Brand Moong Whole (Small) 4Lb": "Dals, Beans & Lentils",
+    "Red Label Natural Care": "Pantry",  # tea; name omits "tea"
+    "Veer Chilli Powder": "Spices & Masalas",
+    "Veer Turmeric Powder": "Spices & Masalas",
+    "Veer Pearled Barnyard Millet": "Rice, Flour & Grains",
+    "Veer Pearled Little Millet": "Rice, Flour & Grains",
+    "Verka Ginger Garlic Paste": "Pantry",
+    "Verka Sarson Ka Saag": "Pantry",  # canned
+    "Delreal Organic Coconut Dates": "Pantry",
+    "Delreal Organic Medjool Dates": "Pantry",
+    "Meharban Medjool Dates": "Pantry",
 }
 
 def categorize(name: str, raw_cat: str) -> str:
